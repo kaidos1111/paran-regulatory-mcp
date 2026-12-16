@@ -1,4 +1,4 @@
-// Paran Regulatory Suite Federated MCP Router (Zero external dependencies, 12 Federal & Compliance Intelligence Servers = 58 Tools)
+// Paran Regulatory Suite Federated MCP Router (Zero external dependencies, 14 Federal & Compliance Intelligence Servers = 68 Tools)
 
 export const SERVERS = [
   {
@@ -72,6 +72,18 @@ export const SERVERS = [
     label: 'CareDocket',
     endpointUrl: 'https://caredocket.paran.app/mcp',
     envKey: 'CAREDOCKET_API_KEY'
+  },
+  {
+    id: 'fleetdocket',
+    label: 'FleetDocket',
+    endpointUrl: 'https://fleetdocket.paran.app/mcp',
+    envKey: 'FLEETDOCKET_API_KEY'
+  },
+  {
+    id: 'pricedocket',
+    label: 'PriceDocket',
+    endpointUrl: 'https://pricedocket.paran.app/mcp',
+    envKey: 'PRICEDOCKET_API_KEY'
   }
 ];
 
@@ -202,7 +214,7 @@ export async function handleFederatedJsonRpc(
       id: msg.id,
       result: {
         protocolVersion: '2025-03-26',
-        serverInfo: { name: 'Paran Regulatory Suite MCP', version: '1.3.0' },
+        serverInfo: { name: 'Paran Regulatory Suite MCP', version: '1.4.0' },
         capabilities: { tools: {} }
       }
     };

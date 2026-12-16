@@ -45,7 +45,9 @@ test('listFederatedTools merges tools with server prefixes and tolerates single-
     'https://cyberdocket.paran.app/mcp': [{ name: 'search_cisa_kevs', description: 'Search CISA KEVs' }],
     'https://bankdocket.paran.app/mcp': [{ name: 'search_fdic_banks', description: 'Search FDIC banks' }],
     'https://ruledocket.paran.app/mcp': [{ name: 'search_federal_rules', description: 'Search Federal Register' }],
-    'https://caredocket.paran.app/mcp': [{ name: 'search_cms_hospitals', description: 'Search CMS hospitals' }]
+    'https://caredocket.paran.app/mcp': [{ name: 'search_cms_hospitals', description: 'Search CMS hospitals' }],
+    'https://fleetdocket.paran.app/mcp': [{ name: 'search_nhtsa_recalls', description: 'Search NHTSA recalls' }],
+    'https://pricedocket.paran.app/mcp': [{ name: 'search_medicare_drug_spending', description: 'Search Medicare Part D' }]
   };
 
   const mockFetch = async (url) => {
@@ -61,7 +63,7 @@ test('listFederatedTools merges tools with server prefixes and tolerates single-
   const { tools, errors } = await listFederatedTools({ servers: SERVERS, env: {}, fetchImpl: mockFetch });
   assert.equal(errors.length, 1);
   assert.equal(errors[0].server, 'safedocket');
-  assert.equal(tools.length, 11);
+  assert.equal(tools.length, 13);
   assert.ok(tools.some((t) => t.name === 'cleardocket_search_510k' && t.description.startsWith('[ClearDocket]')));
   assert.ok(tools.some((t) => t.name === 'awarddocket_list_expiring_recompetes' && t.description.startsWith('[AwardDocket]')));
   assert.ok(tools.some((t) => t.name === 'tradedocket_screen_counterparty' && t.description.startsWith('[TradeDocket]')));
@@ -70,6 +72,8 @@ test('listFederatedTools merges tools with server prefixes and tolerates single-
   assert.ok(tools.some((t) => t.name === 'bankdocket_search_fdic_banks' && t.description.startsWith('[BankDocket]')));
   assert.ok(tools.some((t) => t.name === 'ruledocket_search_federal_rules' && t.description.startsWith('[RuleDocket]')));
   assert.ok(tools.some((t) => t.name === 'caredocket_search_cms_hospitals' && t.description.startsWith('[CareDocket]')));
+  assert.ok(tools.some((t) => t.name === 'fleetdocket_search_nhtsa_recalls' && t.description.startsWith('[FleetDocket]')));
+  assert.ok(tools.some((t) => t.name === 'pricedocket_search_medicare_drug_spending' && t.description.startsWith('[PriceDocket]')));
 });
 
 test('tools/call strips prefix, attaches matching per-server API key, and forwards arguments', async () => {
