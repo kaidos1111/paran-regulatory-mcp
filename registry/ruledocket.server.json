@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "app.paran.ruledocket/ruledocket",
+  "title": "RuleDocket Federal Register",
+  "description": "U.S. Federal Register Final/Proposed Rules, Open Comment Deadlines & CFR regulatory tracker.",
+  "version": "1.0.0",
+  "websiteUrl": "https://ruledocket.paran.app/mcp",
+  "repository": {
+    "url": "https://github.com/kaidos1111/paran-regulatory-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://ruledocket.paran.app/mcp"
+    }
+  ]
+}
