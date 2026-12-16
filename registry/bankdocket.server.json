@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "app.paran.bankdocket/bankdocket",
+  "title": "BankDocket FDIC Call Reports",
+  "description": "FDIC Call Report bank capital ratios across Top 3,000 U.S. banks and Failed Bank List.",
+  "version": "1.0.0",
+  "websiteUrl": "https://bankdocket.paran.app/mcp",
+  "repository": {
+    "url": "https://github.com/kaidos1111/paran-regulatory-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://bankdocket.paran.app/mcp"
+    }
+  ]
+}

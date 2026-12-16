@@ -1,10 +1,10 @@
 {
   "name": "paran-regulatory-mcp",
   "mcpName": "io.github.kaidos1111/paran-regulatory-mcp",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "type": "module",
   "license": "MIT",
-  "description": "Unified MCP bridge federating 38 U.S. federal intelligence tools across FDA, ClinicalTrials, CPSC, SEC, USAspending, OFAC/BIS Sanctions, and NIH RePORTER.",
+  "description": "Unified MCP bridge federating 48 U.S. federal intelligence tools across FDA, ClinicalTrials, CPSC, SEC, USAspending, OFAC/BIS Sanctions, NIH RePORTER, CISA KEV+EPSS, and FDIC Call Reports.",
   "repository": {
     "type": "git",
     "url": "https://github.com/kaidos1111/paran-regulatory-mcp.git"
@@ -30,6 +30,8 @@
     "usaspending",
     "ofac-sanctions",
     "nih-grants",
+    "cisa-kev",
+    "fdic",
     "regulatory-intelligence"
   ]
 }
