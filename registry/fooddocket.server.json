@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "app.paran.fooddocket/fooddocket",
+  "title": "FoodDocket FDA Food Recalls",
+  "description": "U.S. FDA food safety recalls, Class I pathogens, undeclared allergens & supplier screening.",
+  "version": "1.0.0",
+  "websiteUrl": "https://fooddocket.paran.app/mcp",
+  "repository": {
+    "url": "https://github.com/kaidos1111/paran-regulatory-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://fooddocket.paran.app/mcp"
+    }
+  ]
+}

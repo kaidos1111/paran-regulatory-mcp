@@ -34,11 +34,11 @@ function parseCliArgs(argv) {
 function printHelp() {
   process.stdout.write(
     [
-      'paran-regulatory-mcp — Unified U.S. Federal Regulatory, Sanctions, Grants, NHTSA & Medicare MCP Server (68 Tools)',
+      'paran-regulatory-mcp — Unified U.S. Federal Regulatory, Food Safety & EPA Carbon MCP Server (78 Tools)',
       '',
       'Usage:',
       '  paran-regulatory-mcp                              Start MCP JSON-RPC 2.0 stdio server',
-      '  paran-regulatory-mcp --list-tools                 List federated tools across all 14 servers',
+      '  paran-regulatory-mcp --list-tools                 List federated tools across all 16 servers',
       '  paran-regulatory-mcp --tool <name> --args <json>  Run a prefixed tool (e.g. awarddocket_list_expiring_recompetes)',
       '',
       'Optional Team API Keys (unauthenticated free discovery mode works with $0 setup):',

@@ -1,6 +1,6 @@
 # Paran Regulatory Suite MCP (`paran-regulatory-mcp`)
 
-Unified Model Context Protocol (MCP) stdio bridge federating **68 U.S. federal intelligence tools** across **14 authoritative public-domain intelligence APIs**:
+Unified Model Context Protocol (MCP) stdio bridge federating **78 U.S. federal intelligence tools** across **16 authoritative public-domain intelligence APIs**:
 
 | Prefix | Platform | Official Source | Tools |
 | --- | --- | --- | --- |
@@ -18,12 +18,14 @@ Unified Model Context Protocol (MCP) stdio bridge federating **68 U.S. federal i
 | `caredocket_*` | [**CareDocket**](https://caredocket.paran.app) | U.S. CMS Medicare Hospital Quality Stars & Mortality Benchmarks | 5 |
 | `fleetdocket_*` | [**FleetDocket**](https://fleetdocket.paran.app) | U.S. DOT / NHTSA Vehicle Safety Recalls, Do-Not-Drive & Fire Risks | 5 |
 | `pricedocket_*` | [**PriceDocket**](https://pricedocket.paran.app) | U.S. CMS Medicare Part D Drug Spending (2020–2024) & Unit-Cost Inflation | 5 |
+| `fooddocket_*` | [**FoodDocket**](https://fooddocket.paran.app) | U.S. FDA Food Safety Enforcement Recalls, Class I Pathogens & Allergens | 5 |
+| `carbondocket_*` | [**CarbonDocket**](https://carbondocket.paran.app) | U.S. EPA GHGRP Facility Scope 1 CO2e Emissions, Parent Rollups & YoY Deltas | 5 |
 
 ---
 
 ## Official MCP Registry (Streamable HTTP — Zero Install)
 
-All 14 individual intelligence servers are published on the Official Model Context Protocol Registry (`registry.modelcontextprotocol.io`) under verified HTTPS domains:
+All 16 individual intelligence servers are published on the Official Model Context Protocol Registry (`registry.modelcontextprotocol.io`) under verified HTTPS domains:
 
 - `app.paran.cleardocket/cleardocket` → `https://cleardocket.paran.app/mcp`
 - `app.paran.rxdocket/rxdocket` → `https://rxdocket.paran.app/mcp`
@@ -39,6 +41,8 @@ All 14 individual intelligence servers are published on the Official Model Conte
 - `app.paran.caredocket/caredocket` → `https://caredocket.paran.app/mcp`
 - `app.paran.fleetdocket/fleetdocket` → `https://fleetdocket.paran.app/mcp`
 - `app.paran.pricedocket/pricedocket` → `https://pricedocket.paran.app/mcp`
+- `app.paran.fooddocket/fooddocket` → `https://fooddocket.paran.app/mcp`
+- `app.paran.carbondocket/carbondocket` → `https://carbondocket.paran.app/mcp`
 
 ---
 
@@ -66,14 +70,16 @@ Add this configuration to `claude_desktop_config.json` or `.cursor/mcp.json`:
         "RULEDOCKET_API_KEY": "",
         "CAREDOCKET_API_KEY": "",
         "FLEETDOCKET_API_KEY": "",
-        "PRICEDOCKET_API_KEY": ""
+        "PRICEDOCKET_API_KEY": "",
+        "FOODDOCKET_API_KEY": "",
+        "CARBONDOCKET_API_KEY": ""
       }
     }
   }
 }
 ```
 
-- **Free Discovery Mode ($0, zero signup):** Leave any API key blank to query all 68 tools (discovery-capped up to 5 rows/call).
+- **Free Discovery Mode ($0, zero signup):** Leave any API key blank to query all 78 tools (discovery-capped up to 5 rows/call).
 - **Team Uncapped Mode:** Provide a Team API key for up to **50 rows per call** plus full CSV exports and 1-click JSON Data Packs.
 - **Transport Security:** `paran-regulatory-mcp` refuses to transmit any API key over non-HTTPS endpoints (except loopback `127.0.0.1` / `localhost` during local testing).
 
@@ -82,7 +88,7 @@ Add this configuration to `claude_desktop_config.json` or `.cursor/mcp.json`:
 ## CLI Usage
 
 ```bash
-# List all 68 federated tools
+# List all 78 federated tools
 npx -y github:kaidos1111/paran-regulatory-mcp --list-tools
 
 # Screen a corporate counterparty against OFAC / BIS Entity List
