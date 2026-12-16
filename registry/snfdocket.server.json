@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "app.paran.snfdocket/snfdocket",
+  "title": "SnfDocket CMS Nursing Homes",
+  "description": "U.S. CMS Medicare Skilled Nursing Facility ratings, deficiencies, fines, staffing & chain rollups.",
+  "version": "1.0.0",
+  "websiteUrl": "https://snfdocket.paran.app/mcp",
+  "repository": {
+    "url": "https://github.com/kaidos1111/paran-regulatory-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://snfdocket.paran.app/mcp"
+    }
+  ]
+}
