@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "app.paran.disasterdocket/disasterdocket",
+  "title": "DisasterDocket OpenFEMA Tracker",
+  "description": "U.S. OpenFEMA federal disaster declarations, PA/IHP/HMGP funding & state risk scorecard.",
+  "version": "1.0.0",
+  "websiteUrl": "https://disasterdocket.paran.app/mcp",
+  "repository": {
+    "url": "https://github.com/kaidos1111/paran-regulatory-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://disasterdocket.paran.app/mcp"
+    }
+  ]
+}

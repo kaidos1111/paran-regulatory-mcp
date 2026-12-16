@@ -1,4 +1,4 @@
-// Paran Regulatory Suite Federated MCP Router (Zero external dependencies, 18 Federal & Compliance Intelligence Servers = 88 Tools)
+// Paran Regulatory Suite Federated MCP Router (Zero external dependencies, 20 Federal & Compliance Intelligence Servers = 98 Tools)
 
 export const SERVERS = [
   {
@@ -108,6 +108,20 @@ export const SERVERS = [
     label: 'MeatDocket',
     endpointUrl: 'https://meatdocket.paran.app/mcp',
     envKey: 'MEATDOCKET_API_KEY'
+  },
+  {
+    id: 'disasterdocket',
+    label: 'DisasterDocket',
+    endpointUrl: 'https://disasterdocket.paran.app/mcp',
+    envKey: 'DISASTERDOCKET_API_KEY',
+    nativePrefix: true
+  },
+  {
+    id: 'renaldocket',
+    label: 'RenalDocket',
+    endpointUrl: 'https://renaldocket.paran.app/mcp',
+    envKey: 'RENALDOCKET_API_KEY',
+    nativePrefix: true
   }
 ];
 
@@ -188,9 +202,11 @@ export async function listFederatedTools({
     }
     for (const tool of outcome.value.rawTools) {
       if (!tool?.name) continue;
+      const prefix = `${server.id}_`;
+      const prefixedName = tool.name.startsWith(prefix) ? tool.name : `${prefix}${tool.name}`;
       tools.push({
         ...tool,
-        name: `${server.id}_${tool.name}`,
+        name: prefixedName,
         description: `[${server.label}] ${tool.description || ''}`.trim()
       });
     }
@@ -204,8 +220,13 @@ export function parsePrefixedToolName(prefixedName, servers = SERVERS) {
   for (const server of servers) {
     const prefix = `${server.id}_`;
     if (raw.startsWith(prefix)) {
-      const toolName = raw.slice(prefix.length);
-      if (toolName) return { server, toolName };
+      const afterPrefix = raw.slice(prefix.length);
+      if (afterPrefix) {
+        return {
+          server,
+          toolName: server.nativePrefix ? raw : afterPrefix
+        };
+      }
     }
   }
   return null;
@@ -238,7 +259,7 @@ export async function handleFederatedJsonRpc(
       id: msg.id,
       result: {
         protocolVersion: '2025-03-26',
-        serverInfo: { name: 'Paran Regulatory Suite MCP', version: '1.6.0' },
+        serverInfo: { name: 'Paran Regulatory Suite MCP', version: '1.7.0' },
         capabilities: { tools: {} }
       }
     };

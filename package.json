@@ -1,10 +1,10 @@
 {
   "name": "paran-regulatory-mcp",
   "mcpName": "io.github.kaidos1111/paran-regulatory-mcp",
-  "version": "1.6.0",
+  "version": "1.7.0",
   "type": "module",
   "license": "MIT",
-  "description": "Unified MCP bridge federating 88 U.S. federal intelligence tools across FDA (Devices, Drugs, Food), ClinicalTrials, CPSC, SEC, USAspending, OFAC/BIS Sanctions, NIH RePORTER, CISA KEV+EPSS, FDIC Call Reports, Federal Register, CMS Hospitals/Part D/SNFs, NHTSA Recalls, EPA GHGRP & USDA FSIS Recalls.",
+  "description": "Unified MCP bridge federating 98 U.S. federal intelligence tools across FDA (Devices, Drugs, Food), ClinicalTrials, CPSC, SEC, USAspending, OFAC/BIS Sanctions, NIH RePORTER, CISA KEV+EPSS, FDIC Call Reports, Federal Register, CMS (Hospitals, Part D, SNFs, Dialysis), NHTSA Recalls, EPA GHGRP, USDA FSIS & OpenFEMA Disasters.",
   "repository": {
     "type": "git",
     "url": "https://github.com/kaidos1111/paran-regulatory-mcp.git"
@@ -40,6 +40,8 @@
     "epa-ghgrp",
     "cms-snf",
     "usda-fsis",
+    "fema-disasters",
+    "cms-dialysis",
     "regulatory-intelligence"
   ]
 }

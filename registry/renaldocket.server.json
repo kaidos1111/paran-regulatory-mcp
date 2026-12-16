@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "app.paran.renaldocket/renaldocket",
+  "title": "RenalDocket CMS Dialysis",
+  "description": "U.S. CMS Medicare dialysis clinic 5-star ratings, survival/infection outliers & chain rollups.",
+  "version": "1.0.0",
+  "websiteUrl": "https://renaldocket.paran.app/mcp",
+  "repository": {
+    "url": "https://github.com/kaidos1111/paran-regulatory-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://renaldocket.paran.app/mcp"
+    }
+  ]
+}
