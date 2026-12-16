@@ -1,0 +1,34 @@
+{
+  "name": "paran-regulatory-mcp",
+  "mcpName": "io.github.kaidos1111/paran-regulatory-mcp",
+  "version": "1.0.0",
+  "type": "module",
+  "license": "MIT",
+  "description": "Unified Model Context Protocol (MCP) server & stdio bridge federating 28 U.S. federal regulatory & procurement intelligence tools across ClearDocket, RxDocket, TrialDocket, SafeDocket, FilingDocket, and AwardDocket.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kaidos1111/paran-regulatory-mcp.git"
+  },
+  "bin": {
+    "paran-regulatory-mcp": "./bin/paran-regulatory-mcp.mjs"
+  },
+  "exports": "./src/router.mjs",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "homepage": "https://awarddocket.paran.app/mcp",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "fda",
+    "clinicaltrials",
+    "cpsc",
+    "sec-edgar",
+    "usaspending",
+    "federal-contracts",
+    "regulatory-intelligence"
+  ]
+}

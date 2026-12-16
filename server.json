@@ -1,0 +1,20 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
+  "name": "io.github.kaidos1111/paran-regulatory-mcp",
+  "description": "Unified MCP server federating 28 U.S. federal regulatory & procurement tools across FDA 510(k)/Rx/FAERS, ClinicalTrials.gov, CPSC, SEC EDGAR, and USAspending.gov.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/kaidos1111/paran-regulatory-mcp",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "paran-regulatory-mcp",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

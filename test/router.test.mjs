@@ -1,0 +1,132 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+
+import {
+  callUpstreamServer,
+  handleFederatedJsonRpc,
+  listFederatedTools,
+  parsePrefixedToolName,
+  SERVERS
+} from '../src/router.mjs';
+
+test('initialize, ping, and notifications work locally without upstream calls', async () => {
+  const initRes = await handleFederatedJsonRpc({
+    jsonrpc: '2.0',
+    id: 1,
+    method: 'initialize'
+  });
+  assert.equal(initRes.result.protocolVersion, '2025-03-26');
+  assert.equal(initRes.result.serverInfo.name, 'Paran Regulatory Suite MCP');
+
+  const pingRes = await handleFederatedJsonRpc({
+    jsonrpc: '2.0',
+    id: 2,
+    method: 'ping'
+  });
+  assert.deepEqual(pingRes, { jsonrpc: '2.0', id: 2, result: {} });
+
+  const notifRes = await handleFederatedJsonRpc({
+    jsonrpc: '2.0',
+    method: 'notifications/initialized'
+  });
+  assert.equal(notifRes, null);
+});
+
+test('listFederatedTools merges tools with server prefixes and tolerates single-server failures', async () => {
+  const toolCatalog = {
+    'https://cleardocket.paran.app/mcp': [{ name: 'search_510k', description: 'Search 510k' }],
+    'https://rxdocket.paran.app/mcp': [{ name: 'search_drug_shortages', description: 'Search drugs' }],
+    'https://trialdocket.paran.app/mcp': [{ name: 'search_trials', description: 'Search trials' }],
+    'https://safedocket.paran.app/mcp': [{ name: 'search_product_recalls', description: 'Search recalls' }],
+    'https://filingdocket.paran.app/mcp': [{ name: 'search_sec_filings', description: 'Search EDGAR' }],
+    'https://awarddocket.paran.app/mcp': [{ name: 'list_expiring_recompetes', description: 'Expiring awards' }]
+  };
+
+  const mockFetch = async (url) => {
+    if (url.includes('safedocket.paran.app')) {
+      return new Response('upstream failure', { status: 503 });
+    }
+    return new Response(
+      JSON.stringify({ jsonrpc: '2.0', id: 1, result: { tools: toolCatalog[url] || [] } }),
+      { status: 200 }
+    );
+  };
+
+  const { tools, errors } = await listFederatedTools({ servers: SERVERS, env: {}, fetchImpl: mockFetch });
+  assert.equal(errors.length, 1);
+  assert.equal(errors[0].server, 'safedocket');
+  assert.equal(tools.length, 5);
+  assert.ok(tools.some((t) => t.name === 'cleardocket_search_510k' && t.description.startsWith('[ClearDocket]')));
+  assert.ok(tools.some((t) => t.name === 'awarddocket_list_expiring_recompetes' && t.description.startsWith('[AwardDocket]')));
+});
+
+test('tools/call strips prefix, attaches matching per-server API key, and forwards arguments', async () => {
+  const calls = [];
+  const mockFetch = async (url, init) => {
+    calls.push({ url, headers: init.headers, body: JSON.parse(init.body) });
+    return new Response(
+      JSON.stringify({
+        jsonrpc: '2.0',
+        id: 99,
+        result: { structuredContent: { ok: true, returned: 2 } }
+      }),
+      { status: 200 }
+    );
+  };
+
+  const res = await handleFederatedJsonRpc(
+    {
+      jsonrpc: '2.0',
+      id: 42,
+      method: 'tools/call',
+      params: {
+        name: 'awarddocket_list_expiring_recompetes',
+        arguments: { window: 'expiring_90d', limit: 2 }
+      }
+    },
+    {
+      env: { AWARDDOCKET_API_KEY: 'awd_live_secret_token_123' },
+      fetchImpl: mockFetch
+    }
+  );
+
+  assert.equal(calls.length, 1);
+  assert.equal(calls[0].url, 'https://awarddocket.paran.app/mcp');
+  assert.equal(calls[0].headers.Authorization, 'Bearer awd_live_secret_token_123');
+  assert.equal(calls[0].body.params.name, 'list_expiring_recompetes');
+  assert.deepEqual(calls[0].body.params.arguments, { window: 'expiring_90d', limit: 2 });
+  assert.equal(res.id, 42);
+  assert.equal(res.result.structuredContent.ok, true);
+});
+
+test('refuses to transmit API key over non-HTTPS non-localhost endpoint', async () => {
+  await assert.rejects(
+    () =>
+      callUpstreamServer({
+        server: {
+          id: 'awarddocket',
+          label: 'AwardDocket',
+          endpointUrl: 'http://evil.example.com/mcp',
+          envKey: 'AWARDDOCKET_API_KEY'
+        },
+        payload: { jsonrpc: '2.0', id: 1, method: 'tools/list' },
+        apiKey: 'awd_live_secret_token_123',
+        fetchImpl: async () => new Response('{}', { status: 200 })
+      }),
+    /non-HTTPS/
+  );
+});
+
+test('unknown tool or invalid server prefix returns JSON-RPC -32601 error', async () => {
+  assert.equal(parsePrefixedToolName('unknownserver_foo'), null);
+  assert.equal(parsePrefixedToolName('awarddocket_'), null);
+
+  const res = await handleFederatedJsonRpc({
+    jsonrpc: '2.0',
+    id: 7,
+    method: 'tools/call',
+    params: { name: 'bogus_tool', arguments: {} }
+  });
+  assert.equal(res.error.code, -32601);
+  assert.match(res.error.message, /Unknown tool/);
+});
