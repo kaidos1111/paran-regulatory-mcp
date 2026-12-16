@@ -1,8 +1,10 @@
 {
-  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.kaidos1111/paran-regulatory-mcp",
-  "description": "Unified MCP server federating 28 U.S. federal regulatory & procurement tools across FDA 510(k)/Rx/FAERS, ClinicalTrials.gov, CPSC, SEC EDGAR, and USAspending.gov.",
-  "version": "1.0.0",
+  "title": "Paran Regulatory Suite MCP",
+  "description": "38 U.S. federal tools: FDA, Trials, CPSC, SEC EDGAR, USAspending, OFAC/BIS, and NIH grants.",
+  "version": "1.1.0",
+  "websiteUrl": "https://awarddocket.paran.app/mcp",
   "repository": {
     "url": "https://github.com/kaidos1111/paran-regulatory-mcp",
     "source": "github"
@@ -11,7 +13,7 @@
     {
       "registryType": "npm",
       "identifier": "paran-regulatory-mcp",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "transport": {
         "type": "stdio"
       }

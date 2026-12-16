@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "app.paran.awarddocket/awarddocket",
+  "title": "AwardDocket Federal Contracts",
+  "description": "U.S. Treasury USAspending federal contracts, recompetes & agency award data.",
+  "version": "1.0.0",
+  "websiteUrl": "https://awarddocket.paran.app/mcp",
+  "repository": {
+    "url": "https://github.com/kaidos1111/paran-regulatory-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://awarddocket.paran.app/mcp"
+    }
+  ]
+}

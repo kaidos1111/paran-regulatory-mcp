@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "app.paran.rxdocket/rxdocket",
+  "title": "RxDocket FDA Drugs & Shortages",
+  "description": "U.S. FDA Drug Shortages, pharma recalls, Drugs@FDA & FAERS safety intelligence.",
+  "version": "1.0.0",
+  "websiteUrl": "https://rxdocket.paran.app/mcp",
+  "repository": {
+    "url": "https://github.com/kaidos1111/paran-regulatory-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://rxdocket.paran.app/mcp"
+    }
+  ]
+}

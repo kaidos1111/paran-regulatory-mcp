@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "app.paran.cleardocket/cleardocket",
+  "title": "ClearDocket FDA 510(k) & Recalls",
+  "description": "U.S. FDA 510(k) clearances, device recalls & MAUDE safety data for MedTech teams.",
+  "version": "1.0.0",
+  "websiteUrl": "https://cleardocket.paran.app/mcp",
+  "repository": {
+    "url": "https://github.com/kaidos1111/paran-regulatory-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://cleardocket.paran.app/mcp"
+    }
+  ]
+}

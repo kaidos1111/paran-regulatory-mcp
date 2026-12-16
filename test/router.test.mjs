@@ -39,7 +39,9 @@ test('listFederatedTools merges tools with server prefixes and tolerates single-
     'https://trialdocket.paran.app/mcp': [{ name: 'search_trials', description: 'Search trials' }],
     'https://safedocket.paran.app/mcp': [{ name: 'search_product_recalls', description: 'Search recalls' }],
     'https://filingdocket.paran.app/mcp': [{ name: 'search_sec_filings', description: 'Search EDGAR' }],
-    'https://awarddocket.paran.app/mcp': [{ name: 'list_expiring_recompetes', description: 'Expiring awards' }]
+    'https://awarddocket.paran.app/mcp': [{ name: 'list_expiring_recompetes', description: 'Expiring awards' }],
+    'https://tradedocket.paran.app/mcp': [{ name: 'screen_counterparty', description: 'Screen entity' }],
+    'https://grantdocket.paran.app/mcp': [{ name: 'list_sbir_sttr_awards', description: 'NIH SBIR grants' }]
   };
 
   const mockFetch = async (url) => {
@@ -55,9 +57,11 @@ test('listFederatedTools merges tools with server prefixes and tolerates single-
   const { tools, errors } = await listFederatedTools({ servers: SERVERS, env: {}, fetchImpl: mockFetch });
   assert.equal(errors.length, 1);
   assert.equal(errors[0].server, 'safedocket');
-  assert.equal(tools.length, 5);
+  assert.equal(tools.length, 7);
   assert.ok(tools.some((t) => t.name === 'cleardocket_search_510k' && t.description.startsWith('[ClearDocket]')));
   assert.ok(tools.some((t) => t.name === 'awarddocket_list_expiring_recompetes' && t.description.startsWith('[AwardDocket]')));
+  assert.ok(tools.some((t) => t.name === 'tradedocket_screen_counterparty' && t.description.startsWith('[TradeDocket]')));
+  assert.ok(tools.some((t) => t.name === 'grantdocket_list_sbir_sttr_awards' && t.description.startsWith('[GrantDocket]')));
 });
 
 test('tools/call strips prefix, attaches matching per-server API key, and forwards arguments', async () => {

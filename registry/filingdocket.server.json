@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "app.paran.filingdocket/filingdocket",
+  "title": "FilingDocket SEC EDGAR Intelligence",
+  "description": "SEC EDGAR Form 8-K catalysts, Form 4 insider buys, 10-K/10-Q & 13F filings.",
+  "version": "1.0.0",
+  "websiteUrl": "https://filingdocket.paran.app/mcp",
+  "repository": {
+    "url": "https://github.com/kaidos1111/paran-regulatory-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://filingdocket.paran.app/mcp"
+    }
+  ]
+}

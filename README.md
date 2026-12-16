@@ -1,6 +1,6 @@
 # Paran Regulatory Suite MCP (`paran-regulatory-mcp`)
 
-Unified Model Context Protocol (MCP) stdio bridge federating **28 U.S. federal regulatory and procurement tools** across **6 authoritative public-domain intelligence APIs**:
+Unified Model Context Protocol (MCP) stdio bridge federating **38 U.S. federal intelligence tools** across **8 authoritative public-domain intelligence APIs**:
 
 | Prefix | Platform | Official Source | Tools |
 | --- | --- | --- | --- |
@@ -10,6 +10,23 @@ Unified Model Context Protocol (MCP) stdio bridge federating **28 U.S. federal r
 | `safedocket_*` | [**SafeDocket**](https://safedocket.paran.app) | CPSC SaferProducts & FDA Class I Food Recalls | 5 |
 | `filingdocket_*` | [**FilingDocket**](https://filingdocket.paran.app) | SEC EDGAR Form 8-K, Form 4, 10-K/10-Q & 13F-HR Filings | 5 |
 | `awarddocket_*` | [**AwardDocket**](https://awarddocket.paran.app) | U.S. Treasury USAspending.gov Federal Contracts & Recompetes | 5 |
+| `tradedocket_*` | [**TradeDocket**](https://tradedocket.paran.app) | U.S. ITA CSL (OFAC Corporate SDN, BIS Entity List, ITAR) & Notices | 5 |
+| `grantdocket_*` | [**GrantDocket**](https://grantdocket.paran.app) | U.S. NIH RePORTER FY2025–FY2026 SBIR/STTR & R01 Research Grants | 5 |
+
+---
+
+## Official MCP Registry (Streamable HTTP — Zero Install)
+
+All 8 individual intelligence servers are published on the Official Model Context Protocol Registry (`registry.modelcontextprotocol.io`) under verified HTTPS domains:
+
+- `app.paran.cleardocket/cleardocket` → `https://cleardocket.paran.app/mcp`
+- `app.paran.rxdocket/rxdocket` → `https://rxdocket.paran.app/mcp`
+- `app.paran.trialdocket/trialdocket` → `https://trialdocket.paran.app/mcp`
+- `app.paran.safedocket/safedocket` → `https://safedocket.paran.app/mcp`
+- `app.paran.filingdocket/filingdocket` → `https://filingdocket.paran.app/mcp`
+- `app.paran.awarddocket/awarddocket` → `https://awarddocket.paran.app/mcp`
+- `app.paran.tradedocket/tradedocket` → `https://tradedocket.paran.app/mcp`
+- `app.paran.grantdocket/grantdocket` → `https://grantdocket.paran.app/mcp`
 
 ---
 
@@ -29,14 +46,16 @@ Add this configuration to `claude_desktop_config.json` or `.cursor/mcp.json`:
         "TRIALDOCKET_API_KEY": "",
         "SAFEDOCKET_API_KEY": "",
         "FILINGDOCKET_API_KEY": "",
-        "AWARDDOCKET_API_KEY": ""
+        "AWARDDOCKET_API_KEY": "",
+        "TRADEDOCKET_API_KEY": "",
+        "GRANTDOCKET_API_KEY": ""
       }
     }
   }
 }
 ```
 
-- **Free Discovery Mode ($0, zero signup):** Leave any API key blank to query all 28 tools (discovery-capped up to 5 rows/call).
+- **Free Discovery Mode ($0, zero signup):** Leave any API key blank to query all 38 tools (discovery-capped up to 5 rows/call).
 - **Team Uncapped Mode:** Provide a Team API key for up to **50 rows per call** plus full CSV exports and 1-click JSON Data Packs.
 - **Transport Security:** `paran-regulatory-mcp` refuses to transmit any API key over non-HTTPS endpoints (except loopback `127.0.0.1` / `localhost` during local testing).
 
@@ -45,15 +64,15 @@ Add this configuration to `claude_desktop_config.json` or `.cursor/mcp.json`:
 ## CLI Usage
 
 ```bash
-# List all 28 federated tools
+# List all 38 federated tools
 npx -y github:kaidos1111/paran-regulatory-mcp --list-tools
+
+# Screen a corporate counterparty against OFAC / BIS Entity List
+npx -y github:kaidos1111/paran-regulatory-mcp --tool tradedocket_screen_counterparty --args '{"name":"Huawei","limit":5}'
+
+# List active NIH SBIR/STTR biotech grants
+npx -y github:kaidos1111/paran-regulatory-mcp --tool grantdocket_list_sbir_sttr_awards --args '{"limit":5}'
 
 # Query expiring U.S. federal contract recompetes (90-day window)
 npx -y github:kaidos1111/paran-regulatory-mcp --tool awarddocket_list_expiring_recompetes --args '{"window":"expiring_90d","limit":5}'
-
-# Search FDA medical device 510(k) clearances
-npx -y github:kaidos1111/paran-regulatory-mcp --tool cleardocket_search_510k --args '{"q":"glucose","limit":5}'
-
-# Search recent SEC Form 8-K filings
-npx -y github:kaidos1111/paran-regulatory-mcp --tool filingdocket_list_recent_8k_events --args '{"item":"5.02","limit":5}'
 ```

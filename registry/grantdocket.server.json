@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "app.paran.grantdocket/grantdocket",
+  "title": "GrantDocket NIH Research Grants",
+  "description": "Active U.S. NIH RePORTER FY2025-2026 SBIR/STTR & R01 research grant leads.",
+  "version": "1.0.0",
+  "websiteUrl": "https://grantdocket.paran.app/mcp",
+  "repository": {
+    "url": "https://github.com/kaidos1111/paran-regulatory-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://grantdocket.paran.app/mcp"
+    }
+  ]
+}
