@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.kaidos1111/paran-regulatory-mcp",
   "title": "Paran Regulatory Suite MCP",
-  "description": "98 federal tools: FDA, Trials, CPSC, SEC, OFAC, NIH, KEV, FDIC, FR, CMS, NHTSA, EPA, USDA & FEMA.",
-  "version": "1.7.0",
+  "description": "108 federal tools: FDA, Trials, CPSC, SEC, OFAC, NIH, KEV, FDIC, FR, CMS, NHTSA, EPA, USDA & FEMA.",
+  "version": "1.8.0",
   "websiteUrl": "https://awarddocket.paran.app/mcp",
   "repository": {
     "url": "https://github.com/kaidos1111/paran-regulatory-mcp",
@@ -13,7 +13,7 @@
     {
       "registryType": "npm",
       "identifier": "paran-regulatory-mcp",
-      "version": "1.7.0",
+      "version": "1.8.0",
       "transport": {
         "type": "stdio"
       }

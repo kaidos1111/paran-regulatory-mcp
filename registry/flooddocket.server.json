@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "app.paran.flooddocket/flooddocket",
+  "title": "FloodDocket NFIP & HMGP",
+  "description": "OpenFEMA NFIP flood sanctions, CRS insurance discount cities & HMGP mitigation grant funding.",
+  "version": "1.0.0",
+  "websiteUrl": "https://flooddocket.paran.app/mcp",
+  "repository": {
+    "url": "https://github.com/kaidos1111/paran-regulatory-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://flooddocket.paran.app/mcp"
+    }
+  ]
+}
