@@ -254,6 +254,18 @@ export const SERVERS = [
     label: 'ImagingDocket',
     endpointUrl: 'https://imagingdocket.paran.app/mcp',
     envKey: 'IMAGINGDOCKET_API_KEY'
+  },
+  {
+    id: 'finedocket',
+    label: 'FineDocket',
+    endpointUrl: 'https://finedocket.paran.app/mcp',
+    envKey: 'FINEDOCKET_API_KEY'
+  },
+  {
+    id: 'qipdocket',
+    label: 'QipDocket',
+    endpointUrl: 'https://qipdocket.paran.app/mcp',
+    envKey: 'QIPDOCKET_API_KEY'
   }
 ];
 
@@ -391,7 +403,7 @@ export async function handleFederatedJsonRpc(
       id: msg.id,
       result: {
         protocolVersion: '2025-03-26',
-        serverInfo: { name: 'Paran Regulatory Suite MCP', version: '1.18.0' },
+        serverInfo: { name: 'Paran Regulatory Suite MCP', version: '1.19.0' },
         capabilities: { tools: {} }
       }
     };

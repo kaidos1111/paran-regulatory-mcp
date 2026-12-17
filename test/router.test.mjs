@@ -75,7 +75,9 @@ test('listFederatedTools merges tools with server prefixes and tolerates single-
     'https://vbpdocket.paran.app/mcp': [{ name: 'search_vbp_hospitals', description: 'Search CMS Hospital Value-Based Purchasing (HVBP) Total Performance Score & 4 domains' }],
     'https://revisitdocket.paran.app/mcp': [{ name: 'search_revisit_hospitals', description: 'Search CMS Unplanned Hospital Visits, EDAC-30 & Hybrid HWR readmissions' }],
     'https://surveydocket.paran.app/mcp': [{ name: 'search_survey_hospitals', description: 'Search CMS HCAHPS Hospital Patient Survey star ratings & 12 domains' }],
-    'https://imagingdocket.paran.app/mcp': [{ name: 'search_imaging_hospitals', description: 'Search CMS Hospital Outpatient Imaging Efficiency OP-10 & OP-39 scores' }]
+    'https://imagingdocket.paran.app/mcp': [{ name: 'search_imaging_hospitals', description: 'Search CMS Hospital Outpatient Imaging Efficiency OP-10 & OP-39 scores' }],
+    'https://finedocket.paran.app/mcp': [{ name: 'search_fine_facilities', description: 'Search U.S. CMS Nursing Home CMP Fines & Payment Denials' }],
+    'https://qipdocket.paran.app/mcp': [{ name: 'search_qip_facilities', description: 'Search U.S. CMS ESRD QIP PY 2026 dialysis TPS & payment reductions' }]
   };
 
   const mockFetch = async (url) => {
@@ -91,7 +93,7 @@ test('listFederatedTools merges tools with server prefixes and tolerates single-
   const { tools, errors } = await listFederatedTools({ servers: SERVERS, env: {}, fetchImpl: mockFetch });
   assert.equal(errors.length, 1);
   assert.equal(errors[0].server, 'safedocket');
-  assert.equal(tools.length, 41);
+  assert.equal(tools.length, 43);
   assert.ok(tools.some((t) => t.name === 'cleardocket_search_510k' && t.description.startsWith('[ClearDocket]')));
   assert.ok(tools.some((t) => t.name === 'awarddocket_list_expiring_recompetes' && t.description.startsWith('[AwardDocket]')));
   assert.ok(tools.some((t) => t.name === 'tradedocket_screen_counterparty' && t.description.startsWith('[TradeDocket]')));
@@ -130,6 +132,8 @@ test('listFederatedTools merges tools with server prefixes and tolerates single-
   assert.ok(tools.some((t) => t.name === 'revisitdocket_search_revisit_hospitals' && t.description.startsWith('[RevisitDocket]')));
   assert.ok(tools.some((t) => t.name === 'surveydocket_search_survey_hospitals' && t.description.startsWith('[SurveyDocket]')));
   assert.ok(tools.some((t) => t.name === 'imagingdocket_search_imaging_hospitals' && t.description.startsWith('[ImagingDocket]')));
+  assert.ok(tools.some((t) => t.name === 'finedocket_search_fine_facilities' && t.description.startsWith('[FineDocket]')));
+  assert.ok(tools.some((t) => t.name === 'qipdocket_search_qip_facilities' && t.description.startsWith('[QipDocket]')));
 });
 
 test('tools/call strips prefix, attaches matching per-server API key, and forwards arguments', async () => {
