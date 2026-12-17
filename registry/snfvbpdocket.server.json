@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "app.paran.snfvbpdocket/snfvbpdocket",
+  "title": "SnfVbpDocket CMS SNF VBP Multipliers",
+  "description": "U.S. CMS FY 2027 SNF VBP incentive payment multipliers, rankings & 8 expanded nursing home measures.",
+  "version": "1.0.0",
+  "websiteUrl": "https://snfvbpdocket.paran.app/mcp",
+  "repository": {
+    "url": "https://github.com/kaidos1111/paran-regulatory-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://snfvbpdocket.paran.app/mcp"
+    }
+  ]
+}

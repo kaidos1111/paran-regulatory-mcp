@@ -266,6 +266,18 @@ export const SERVERS = [
     label: 'QipDocket',
     endpointUrl: 'https://qipdocket.paran.app/mcp',
     envKey: 'QIPDOCKET_API_KEY'
+  },
+  {
+    id: 'snfvbpdocket',
+    label: 'SnfVbpDocket',
+    endpointUrl: 'https://snfvbpdocket.paran.app/mcp',
+    envKey: 'SNFVBPDOCKET_API_KEY'
+  },
+  {
+    id: 'oasdocket',
+    label: 'OasDocket',
+    endpointUrl: 'https://oasdocket.paran.app/mcp',
+    envKey: 'OASDOCKET_API_KEY'
   }
 ];
 
@@ -403,7 +415,7 @@ export async function handleFederatedJsonRpc(
       id: msg.id,
       result: {
         protocolVersion: '2025-03-26',
-        serverInfo: { name: 'Paran Regulatory Suite MCP', version: '1.19.0' },
+        serverInfo: { name: 'Paran Regulatory Suite MCP', version: '1.20.0' },
         capabilities: { tools: {} }
       }
     };

@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "app.paran.oasdocket/oasdocket",
+  "title": "OasDocket CMS OAS CAHPS Outpatient",
+  "description": "U.S. CMS OAS CAHPS hospital outpatient Top-Box 9-10 ratings, recommendation % & 5 linear scores.",
+  "version": "1.0.0",
+  "websiteUrl": "https://oasdocket.paran.app/mcp",
+  "repository": {
+    "url": "https://github.com/kaidos1111/paran-regulatory-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://oasdocket.paran.app/mcp"
+    }
+  ]
+}

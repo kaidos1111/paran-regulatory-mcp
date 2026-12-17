@@ -1,10 +1,10 @@
 {
   "name": "paran-regulatory-mcp",
   "mcpName": "io.github.kaidos1111/paran-regulatory-mcp",
-  "version": "1.19.0",
+  "version": "1.20.0",
   "type": "module",
   "license": "MIT",
-  "description": "Unified MCP bridge federating 218 U.S. federal intelligence tools across FDA (Devices, Drugs, Food), ClinicalTrials, CPSC, SEC, USAspending, OFAC/BIS Sanctions, NIH RePORTER, CISA KEV+EPSS, FDIC Call Reports, Federal Register, CMS (Hospitals, Part D, SNFs, Dialysis, Home Health/HHVBP, Hospice, ASCs, Inpatient Rehab IRFs, Inpatient Psych IPFs, LTCHs, HACRP, HRRP, HAI Infections, Maternal Health, Complications/PSI-90, Sepsis/ED, Payment/Value of Care, MSPB Episode Spend, HVBP Total Performance Scores, Unplanned Visits/EDAC, HCAHPS Patient Surveys, Outpatient Imaging Efficiency, SNF CMP Penalties, ESRD QIP Dialysis), NHTSA Recalls, EPA GHGRP, USDA FSIS & OpenFEMA (Disasters, NFIP/HMGP, Hazard Mitigation Plans, Firefighter Grants, Public Assistance Rebuild).",
+  "description": "Unified MCP bridge federating 228 U.S. federal intelligence tools across FDA (Devices, Drugs, Food), ClinicalTrials, CPSC, SEC, USAspending, OFAC/BIS Sanctions, NIH RePORTER, CISA KEV+EPSS, FDIC Call Reports, Federal Register, CMS (Hospitals, Part D, SNFs, Dialysis, Home Health/HHVBP, Hospice, ASCs, Inpatient Rehab IRFs, Inpatient Psych IPFs, LTCHs, HACRP, HRRP, HAI Infections, Maternal Health, Complications/PSI-90, Sepsis/ED, Payment/Value of Care, MSPB Episode Spend, HVBP Total Performance Scores, Unplanned Visits/EDAC, HCAHPS Patient Surveys, Outpatient Imaging Efficiency, SNF CMP Penalties, ESRD QIP Dialysis, SNF VBP Multipliers, OAS CAHPS Outpatient), NHTSA Recalls, EPA GHGRP, USDA FSIS & OpenFEMA (Disasters, NFIP/HMGP, Hazard Mitigation Plans, Firefighter Grants, Public Assistance Rebuild).",
   "repository": {
     "type": "git",
     "url": "https://github.com/kaidos1111/paran-regulatory-mcp.git"
