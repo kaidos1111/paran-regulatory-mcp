@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "app.paran.rebuilddocket/rebuilddocket",
+  "title": "RebuildDocket FEMA PA",
+  "description": "U.S. OpenFEMA Public Assistance disaster grant applicants, projects & federal obligations.",
+  "version": "1.0.0",
+  "websiteUrl": "https://rebuilddocket.paran.app/mcp",
+  "repository": {
+    "url": "https://github.com/kaidos1111/paran-regulatory-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://rebuilddocket.paran.app/mcp"
+    }
+  ]
+}

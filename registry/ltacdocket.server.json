@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "app.paran.ltacdocket/ltacdocket",
+  "title": "LtacDocket CMS LTCH",
+  "description": "U.S. CMS Long-Term Care Hospitals (LTCH): CAUTI/CLABSI SIRs, ventilator weaning & MSPB.",
+  "version": "1.0.0",
+  "websiteUrl": "https://ltacdocket.paran.app/mcp",
+  "repository": {
+    "url": "https://github.com/kaidos1111/paran-regulatory-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://ltacdocket.paran.app/mcp"
+    }
+  ]
+}

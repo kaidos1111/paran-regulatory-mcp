@@ -1,6 +1,6 @@
 # Paran Regulatory Suite MCP (`paran-regulatory-mcp`)
 
-Unified Model Context Protocol (MCP) stdio bridge federating **138 U.S. federal intelligence tools** across **28 authoritative public-domain intelligence APIs**:
+Unified Model Context Protocol (MCP) stdio bridge federating **148 U.S. federal intelligence tools** across **30 authoritative public-domain intelligence APIs**:
 
 | Prefix | Platform | Official Source | Tools |
 | --- | --- | --- | --- |
@@ -32,12 +32,14 @@ Unified Model Context Protocol (MCP) stdio bridge federating **138 U.S. federal 
 | `mitigatedocket_*` | [**MitigateDocket**](https://mitigatedocket.paran.app) | U.S. FEMA Hazard Mitigation Plans (HMP), Grant Eligibility & Municipal RFP Windows | 5 |
 | `psychdocket_*` | [**PsychDocket**](https://psychdocket.paran.app) | U.S. CMS Inpatient Psychiatric Facilities (IPF), Restraint, Seclusion & 30d Readmissions | 5 |
 | `firedocket_*` | [**FireDocket**](https://firedocket.paran.app) | U.S. OpenFEMA Firefighter & Preparedness Grants (AFG, SAFER, FP&S, HSGP) & Recipients | 5 |
+| `ltacdocket_*` | [**LtacDocket**](https://ltacdocket.paran.app) | U.S. CMS Long-Term Care Hospitals (LTCH), CAUTI/CLABSI SIRs, Vent Weaning & MSPB | 5 |
+| `rebuilddocket_*` | [**RebuildDocket**](https://rebuilddocket.paran.app) | U.S. OpenFEMA Public Assistance (PA) Disaster Grant Applicants, Projects & Obligations | 5 |
 
 ---
 
 ## Official MCP Registry (Streamable HTTP — Zero Install)
 
-All 28 individual intelligence servers are published on the Official Model Context Protocol Registry (`registry.modelcontextprotocol.io`) under verified HTTPS domains:
+All 30 individual intelligence servers are published on the Official Model Context Protocol Registry (`registry.modelcontextprotocol.io`) under verified HTTPS domains:
 
 - `app.paran.cleardocket/cleardocket` → `https://cleardocket.paran.app/mcp`
 - `app.paran.rxdocket/rxdocket` → `https://rxdocket.paran.app/mcp`
@@ -67,6 +69,8 @@ All 28 individual intelligence servers are published on the Official Model Conte
 - `app.paran.mitigatedocket/mitigatedocket` → `https://mitigatedocket.paran.app/mcp`
 - `app.paran.psychdocket/psychdocket` → `https://psychdocket.paran.app/mcp`
 - `app.paran.firedocket/firedocket` → `https://firedocket.paran.app/mcp`
+- `app.paran.ltacdocket/ltacdocket` → `https://ltacdocket.paran.app/mcp`
+- `app.paran.rebuilddocket/rebuilddocket` → `https://rebuilddocket.paran.app/mcp`
 
 ---
 
@@ -108,14 +112,16 @@ Add this configuration to `claude_desktop_config.json` or `.cursor/mcp.json`:
         "REHABDOCKET_API_KEY": "",
         "MITIGATEDOCKET_API_KEY": "",
         "PSYCHDOCKET_API_KEY": "",
-        "FIREDOCKET_API_KEY": ""
+        "FIREDOCKET_API_KEY": "",
+        "LTACDOCKET_API_KEY": "",
+        "REBUILDDOCKET_API_KEY": ""
       }
     }
   }
 }
 ```
 
-- **Free Discovery Mode ($0, zero signup):** Leave any API key blank to query all 138 tools (discovery-capped up to 5 rows/call).
+- **Free Discovery Mode ($0, zero signup):** Leave any API key blank to query all 148 tools (discovery-capped up to 5 rows/call).
 - **Team Uncapped Mode:** Provide a Team API key for up to **50 rows per call** plus full CSV exports and 1-click JSON Data Packs.
 - **Transport Security:** `paran-regulatory-mcp` refuses to transmit any API key over non-HTTPS endpoints (except loopback `127.0.0.1` / `localhost` during local testing).
 
@@ -124,7 +130,7 @@ Add this configuration to `claude_desktop_config.json` or `.cursor/mcp.json`:
 ## CLI Usage
 
 ```bash
-# List all 138 federated tools
+# List all 148 federated tools
 npx -y github:kaidos1111/paran-regulatory-mcp --list-tools
 
 # Screen a corporate counterparty against OFAC / BIS Entity List

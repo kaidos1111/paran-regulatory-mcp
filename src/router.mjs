@@ -170,6 +170,18 @@ export const SERVERS = [
     label: 'FireDocket',
     endpointUrl: 'https://firedocket.paran.app/mcp',
     envKey: 'FIREDOCKET_API_KEY'
+  },
+  {
+    id: 'ltacdocket',
+    label: 'LtacDocket',
+    endpointUrl: 'https://ltacdocket.paran.app/mcp',
+    envKey: 'LTACDOCKET_API_KEY'
+  },
+  {
+    id: 'rebuilddocket',
+    label: 'RebuildDocket',
+    endpointUrl: 'https://rebuilddocket.paran.app/mcp',
+    envKey: 'REBUILDDOCKET_API_KEY'
   }
 ];
 
@@ -307,7 +319,7 @@ export async function handleFederatedJsonRpc(
       id: msg.id,
       result: {
         protocolVersion: '2025-03-26',
-        serverInfo: { name: 'Paran Regulatory Suite MCP', version: '1.11.0' },
+        serverInfo: { name: 'Paran Regulatory Suite MCP', version: '1.12.0' },
         capabilities: { tools: {} }
       }
     };
