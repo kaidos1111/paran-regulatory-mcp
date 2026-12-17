@@ -71,7 +71,9 @@ test('listFederatedTools merges tools with server prefixes and tolerates single-
     'https://safetydocket.paran.app/mcp': [{ name: 'search_safety_hospitals', description: 'Search CMS Complications & Deaths (PSI-90, ISCMR & 30-day mortality)' }],
     'https://sepsisdocket.paran.app/mcp': [{ name: 'search_sepsis_hospitals', description: 'Search CMS SEP-1 Sepsis Bundles, ED departure wait times (OP-18b) & LWBS' }],
     'https://valuedocket.paran.app/mcp': [{ name: 'search_value_hospitals', description: 'Search CMS Payment & Value of Care (PAYM_30 AMI/HF/PN & PAYM_90 Hip/Knee)' }],
-    'https://spenddocket.paran.app/mcp': [{ name: 'search_spend_hospitals', description: 'Search CMS Medicare Spending Per Beneficiary (MSPB) episodes & post-30d SNF/HHA' }]
+    'https://spenddocket.paran.app/mcp': [{ name: 'search_spend_hospitals', description: 'Search CMS Medicare Spending Per Beneficiary (MSPB) episodes & post-30d SNF/HHA' }],
+    'https://vbpdocket.paran.app/mcp': [{ name: 'search_vbp_hospitals', description: 'Search CMS Hospital Value-Based Purchasing (HVBP) Total Performance Score & 4 domains' }],
+    'https://revisitdocket.paran.app/mcp': [{ name: 'search_revisit_hospitals', description: 'Search CMS Unplanned Hospital Visits, EDAC-30 & Hybrid HWR readmissions' }]
   };
 
   const mockFetch = async (url) => {
@@ -87,7 +89,7 @@ test('listFederatedTools merges tools with server prefixes and tolerates single-
   const { tools, errors } = await listFederatedTools({ servers: SERVERS, env: {}, fetchImpl: mockFetch });
   assert.equal(errors.length, 1);
   assert.equal(errors[0].server, 'safedocket');
-  assert.equal(tools.length, 37);
+  assert.equal(tools.length, 39);
   assert.ok(tools.some((t) => t.name === 'cleardocket_search_510k' && t.description.startsWith('[ClearDocket]')));
   assert.ok(tools.some((t) => t.name === 'awarddocket_list_expiring_recompetes' && t.description.startsWith('[AwardDocket]')));
   assert.ok(tools.some((t) => t.name === 'tradedocket_screen_counterparty' && t.description.startsWith('[TradeDocket]')));
@@ -122,6 +124,8 @@ test('listFederatedTools merges tools with server prefixes and tolerates single-
   assert.ok(tools.some((t) => t.name === 'sepsisdocket_search_sepsis_hospitals' && t.description.startsWith('[SepsisDocket]')));
   assert.ok(tools.some((t) => t.name === 'valuedocket_search_value_hospitals' && t.description.startsWith('[ValueDocket]')));
   assert.ok(tools.some((t) => t.name === 'spenddocket_search_spend_hospitals' && t.description.startsWith('[SpendDocket]')));
+  assert.ok(tools.some((t) => t.name === 'vbpdocket_search_vbp_hospitals' && t.description.startsWith('[VbpDocket]')));
+  assert.ok(tools.some((t) => t.name === 'revisitdocket_search_revisit_hospitals' && t.description.startsWith('[RevisitDocket]')));
 });
 
 test('tools/call strips prefix, attaches matching per-server API key, and forwards arguments', async () => {

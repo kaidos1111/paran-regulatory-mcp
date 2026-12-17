@@ -230,6 +230,18 @@ export const SERVERS = [
     label: 'SpendDocket',
     endpointUrl: 'https://spenddocket.paran.app/mcp',
     envKey: 'SPENDDOCKET_API_KEY'
+  },
+  {
+    id: 'vbpdocket',
+    label: 'VbpDocket',
+    endpointUrl: 'https://vbpdocket.paran.app/mcp',
+    envKey: 'VBPDOCKET_API_KEY'
+  },
+  {
+    id: 'revisitdocket',
+    label: 'RevisitDocket',
+    endpointUrl: 'https://revisitdocket.paran.app/mcp',
+    envKey: 'REVISITDOCKET_API_KEY'
   }
 ];
 
@@ -367,7 +379,7 @@ export async function handleFederatedJsonRpc(
       id: msg.id,
       result: {
         protocolVersion: '2025-03-26',
-        serverInfo: { name: 'Paran Regulatory Suite MCP', version: '1.16.0' },
+        serverInfo: { name: 'Paran Regulatory Suite MCP', version: '1.17.0' },
         capabilities: { tools: {} }
       }
     };
