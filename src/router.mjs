@@ -218,6 +218,18 @@ export const SERVERS = [
     label: 'SepsisDocket',
     endpointUrl: 'https://sepsisdocket.paran.app/mcp',
     envKey: 'SEPSISDOCKET_API_KEY'
+  },
+  {
+    id: 'valuedocket',
+    label: 'ValueDocket',
+    endpointUrl: 'https://valuedocket.paran.app/mcp',
+    envKey: 'VALUEDOCKET_API_KEY'
+  },
+  {
+    id: 'spenddocket',
+    label: 'SpendDocket',
+    endpointUrl: 'https://spenddocket.paran.app/mcp',
+    envKey: 'SPENDDOCKET_API_KEY'
   }
 ];
 
@@ -355,7 +367,7 @@ export async function handleFederatedJsonRpc(
       id: msg.id,
       result: {
         protocolVersion: '2025-03-26',
-        serverInfo: { name: 'Paran Regulatory Suite MCP', version: '1.15.0' },
+        serverInfo: { name: 'Paran Regulatory Suite MCP', version: '1.16.0' },
         capabilities: { tools: {} }
       }
     };

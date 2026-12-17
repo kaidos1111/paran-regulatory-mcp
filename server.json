@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.kaidos1111/paran-regulatory-mcp",
   "title": "Paran Regulatory Suite MCP",
-  "description": "178 federal tools across 36 U.S. regulatory, healthcare (PSI-90/Sepsis/HAI), finance & FEMA APIs.",
-  "version": "1.15.0",
+  "description": "188 federal tools across 38 U.S. regulatory, healthcare (Value/Spend/PSI-90), finance & FEMA APIs.",
+  "version": "1.16.0",
   "websiteUrl": "https://awarddocket.paran.app/mcp",
   "repository": {
     "url": "https://github.com/kaidos1111/paran-regulatory-mcp",
@@ -13,7 +13,7 @@
     {
       "registryType": "npm",
       "identifier": "paran-regulatory-mcp",
-      "version": "1.15.0",
+      "version": "1.16.0",
       "transport": {
         "type": "stdio"
       }

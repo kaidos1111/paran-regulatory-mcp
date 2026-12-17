@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "app.paran.spenddocket/spenddocket",
+  "title": "SpendDocket CMS MSPB Episodes",
+  "description": "U.S. CMS Medicare Spending Per Beneficiary (MSPB) episodes & post-30d SNF/HHA/inpatient spend.",
+  "version": "1.0.0",
+  "websiteUrl": "https://spenddocket.paran.app/mcp",
+  "repository": {
+    "url": "https://github.com/kaidos1111/paran-regulatory-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://spenddocket.paran.app/mcp"
+    }
+  ]
+}
