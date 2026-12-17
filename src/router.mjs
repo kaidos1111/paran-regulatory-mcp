@@ -158,6 +158,18 @@ export const SERVERS = [
     label: 'MitigateDocket',
     endpointUrl: 'https://mitigatedocket.paran.app/mcp',
     envKey: 'MITIGATEDOCKET_API_KEY'
+  },
+  {
+    id: 'psychdocket',
+    label: 'PsychDocket',
+    endpointUrl: 'https://psychdocket.paran.app/mcp',
+    envKey: 'PSYCHDOCKET_API_KEY'
+  },
+  {
+    id: 'firedocket',
+    label: 'FireDocket',
+    endpointUrl: 'https://firedocket.paran.app/mcp',
+    envKey: 'FIREDOCKET_API_KEY'
   }
 ];
 
@@ -295,7 +307,7 @@ export async function handleFederatedJsonRpc(
       id: msg.id,
       result: {
         protocolVersion: '2025-03-26',
-        serverInfo: { name: 'Paran Regulatory Suite MCP', version: '1.10.0' },
+        serverInfo: { name: 'Paran Regulatory Suite MCP', version: '1.11.0' },
         capabilities: { tools: {} }
       }
     };
