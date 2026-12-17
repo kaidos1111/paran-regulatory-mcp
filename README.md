@@ -1,6 +1,6 @@
 # Paran Regulatory Suite MCP (`paran-regulatory-mcp`)
 
-Unified Model Context Protocol (MCP) stdio bridge federating **168 U.S. federal intelligence tools** across **34 authoritative public-domain intelligence APIs**:
+Unified Model Context Protocol (MCP) stdio bridge federating **178 U.S. federal intelligence tools** across **36 authoritative public-domain intelligence APIs**:
 
 | Prefix | Platform | Official Source | Tools |
 | --- | --- | --- | --- |
@@ -38,12 +38,14 @@ Unified Model Context Protocol (MCP) stdio bridge federating **168 U.S. federal 
 | `readmitdocket_*` | [**ReadmitDocket**](https://readmitdocket.paran.app) | U.S. CMS Hospital Readmissions Reduction Program (HRRP) 6-Condition Excess Readmission Ratios | 5 |
 | `infectdocket_*` | [**InfectDocket**](https://infectdocket.paran.app) | U.S. CMS Healthcare-Associated Infections (HAI) CLABSI, CAUTI, SSI, MRSA &amp; C. diff SIRs | 5 |
 | `maternaldocket_*` | [**MaternalDocket**](https://maternaldocket.paran.app) | U.S. CMS Maternal Health Cesarean (PC-02), Severe Obstetric Complications (PC-07a/b) &amp; SM-7 | 5 |
+| `safetydocket_*` | [**SafetyDocket**](https://safetydocket.paran.app) | U.S. CMS Complications &amp; Deaths (PSI-90, ISCMR, Hip/Knee &amp; 30-Day Mortality) | 5 |
+| `sepsisdocket_*` | [**SepsisDocket**](https://sepsisdocket.paran.app) | U.S. CMS SEP-1 Sepsis Bundles, ED Wait Times (OP-18b), LWBS (OP-22), Stroke &amp; VTE | 5 |
 
 ---
 
 ## Official MCP Registry (Streamable HTTP — Zero Install)
 
-All 34 individual intelligence servers are published on the Official Model Context Protocol Registry (`registry.modelcontextprotocol.io`) under verified HTTPS domains:
+All 36 individual intelligence servers are published on the Official Model Context Protocol Registry (`registry.modelcontextprotocol.io`) under verified HTTPS domains:
 
 - `app.paran.cleardocket/cleardocket` → `https://cleardocket.paran.app/mcp`
 - `app.paran.rxdocket/rxdocket` → `https://rxdocket.paran.app/mcp`
@@ -79,6 +81,8 @@ All 34 individual intelligence servers are published on the Official Model Conte
 - `app.paran.readmitdocket/readmitdocket` → `https://readmitdocket.paran.app/mcp`
 - `app.paran.infectdocket/infectdocket` → `https://infectdocket.paran.app/mcp`
 - `app.paran.maternaldocket/maternaldocket` → `https://maternaldocket.paran.app/mcp`
+- `app.paran.safetydocket/safetydocket` → `https://safetydocket.paran.app/mcp`
+- `app.paran.sepsisdocket/sepsisdocket` → `https://sepsisdocket.paran.app/mcp`
 
 ---
 
@@ -126,14 +130,16 @@ Add this configuration to `claude_desktop_config.json` or `.cursor/mcp.json`:
         "PENALTYDOCKET_API_KEY": "",
         "READMITDOCKET_API_KEY": "",
         "INFECTDOCKET_API_KEY": "",
-        "MATERNALDOCKET_API_KEY": ""
+        "MATERNALDOCKET_API_KEY": "",
+        "SAFETYDOCKET_API_KEY": "",
+        "SEPSISDOCKET_API_KEY": ""
       }
     }
   }
 }
 ```
 
-- **Free Discovery Mode ($0, zero signup):** Leave any API key blank to query all 168 tools (discovery-capped up to 5 rows/call).
+- **Free Discovery Mode ($0, zero signup):** Leave any API key blank to query all 178 tools (discovery-capped up to 5 rows/call).
 - **Team Uncapped Mode:** Provide a Team API key for up to **50 rows per call** plus full CSV exports and 1-click JSON Data Packs.
 - **Transport Security:** `paran-regulatory-mcp` refuses to transmit any API key over non-HTTPS endpoints (except loopback `127.0.0.1` / `localhost` during local testing).
 
@@ -142,7 +148,7 @@ Add this configuration to `claude_desktop_config.json` or `.cursor/mcp.json`:
 ## CLI Usage
 
 ```bash
-# List all 168 federated tools
+# List all 178 federated tools
 npx -y github:kaidos1111/paran-regulatory-mcp --list-tools
 
 # Screen a corporate counterparty against OFAC / BIS Entity List

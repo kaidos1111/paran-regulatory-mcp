@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "app.paran.sepsisdocket/sepsisdocket",
+  "title": "SepsisDocket CMS Timely Care",
+  "description": "U.S. CMS SEP-1 Sepsis Bundles, ED departure wait times (OP-18b), LWBS (OP-22), Stroke & VTE.",
+  "version": "1.0.0",
+  "websiteUrl": "https://sepsisdocket.paran.app/mcp",
+  "repository": {
+    "url": "https://github.com/kaidos1111/paran-regulatory-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://sepsisdocket.paran.app/mcp"
+    }
+  ]
+}
