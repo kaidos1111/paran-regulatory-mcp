@@ -182,6 +182,18 @@ export const SERVERS = [
     label: 'RebuildDocket',
     endpointUrl: 'https://rebuilddocket.paran.app/mcp',
     envKey: 'REBUILDDOCKET_API_KEY'
+  },
+  {
+    id: 'penaltydocket',
+    label: 'PenaltyDocket',
+    endpointUrl: 'https://penaltydocket.paran.app/mcp',
+    envKey: 'PENALTYDOCKET_API_KEY'
+  },
+  {
+    id: 'readmitdocket',
+    label: 'ReadmitDocket',
+    endpointUrl: 'https://readmitdocket.paran.app/mcp',
+    envKey: 'READMITDOCKET_API_KEY'
   }
 ];
 
@@ -319,7 +331,7 @@ export async function handleFederatedJsonRpc(
       id: msg.id,
       result: {
         protocolVersion: '2025-03-26',
-        serverInfo: { name: 'Paran Regulatory Suite MCP', version: '1.12.0' },
+        serverInfo: { name: 'Paran Regulatory Suite MCP', version: '1.13.0' },
         capabilities: { tools: {} }
       }
     };
