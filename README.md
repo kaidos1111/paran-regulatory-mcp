@@ -14,6 +14,17 @@ Unified Model Context Protocol (MCP) router & federated stdio bridge connecting 
 
 ---
 
+## Inspect & Test Online (Glama)
+
+[![kaidos1111/paran-regulatory-mcp MCP server](https://glama.ai/mcp/servers/kaidos1111/paran-regulatory-mcp/badges/score.svg)](https://glama.ai/mcp/servers/kaidos1111/paran-regulatory-mcp)
+
+Try **paran-regulatory-mcp** before installing locally on [Glama MCP Server Directory](https://glama.ai/mcp/servers/kaidos1111/paran-regulatory-mcp):
+
+- Browse all **228 federated U.S. regulatory tools** and check the live server quality score.
+- Test any endpoint interactively in your browser using [Glama MCP Inspector](https://glama.ai/mcp/inspector).
+
+---
+
 ## 10-Second Quickstart
 
 ### Option 1: Claude Code CLI (Direct Streamable HTTP — Zero Install)
