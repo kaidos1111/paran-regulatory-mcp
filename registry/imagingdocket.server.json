@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "app.paran.imagingdocket/imagingdocket",
+  "title": "ImagingDocket CMS OP Imaging",
+  "description": "U.S. CMS Outpatient Imaging Efficiency OP-10 CT contrast double-scan & OP-39 breast recall rates.",
+  "version": "1.0.0",
+  "websiteUrl": "https://imagingdocket.paran.app/mcp",
+  "repository": {
+    "url": "https://github.com/kaidos1111/paran-regulatory-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://imagingdocket.paran.app/mcp"
+    }
+  ]
+}
