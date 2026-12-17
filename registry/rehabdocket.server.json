@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "app.paran.rehabdocket/rehabdocket",
+  "title": "RehabDocket CMS IRF",
+  "description": "U.S. CMS Inpatient Rehabilitation Facilities (IRF): DTC, readmissions, HAIs, MSPB & case-mix.",
+  "version": "1.0.0",
+  "websiteUrl": "https://rehabdocket.paran.app/mcp",
+  "repository": {
+    "url": "https://github.com/kaidos1111/paran-regulatory-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://rehabdocket.paran.app/mcp"
+    }
+  ]
+}
