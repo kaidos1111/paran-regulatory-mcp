@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "app.paran.infectdocket/infectdocket",
+  "title": "InfectDocket CMS HAI",
+  "description": "U.S. CMS Hospital-Associated Infections (CLABSI, CAUTI, SSI, MRSA, C. diff) SIRs & observed cases.",
+  "version": "1.0.0",
+  "websiteUrl": "https://infectdocket.paran.app/mcp",
+  "repository": {
+    "url": "https://github.com/kaidos1111/paran-regulatory-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://infectdocket.paran.app/mcp"
+    }
+  ]
+}

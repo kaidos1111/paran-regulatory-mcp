@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "app.paran.maternaldocket/maternaldocket",
+  "title": "MaternalDocket CMS Maternal",
+  "description": "U.S. CMS Maternal Health Cesarean (PC-02), Severe Obstetric Complications (PC-07a/b) & SM-7 data.",
+  "version": "1.0.0",
+  "websiteUrl": "https://maternaldocket.paran.app/mcp",
+  "repository": {
+    "url": "https://github.com/kaidos1111/paran-regulatory-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://maternaldocket.paran.app/mcp"
+    }
+  ]
+}

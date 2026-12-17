@@ -65,7 +65,9 @@ test('listFederatedTools merges tools with server prefixes and tolerates single-
     'https://ltacdocket.paran.app/mcp': [{ name: 'search_ltac_hospitals', description: 'Search CMS Long-Term Care Hospitals (LTCH)' }],
     'https://rebuilddocket.paran.app/mcp': [{ name: 'search_rebuild_projects', description: 'Search OpenFEMA Public Assistance disaster grant applicants & projects' }],
     'https://penaltydocket.paran.app/mcp': [{ name: 'search_hac_penalties', description: 'Search CMS Hospital-Acquired Condition (HACRP) 1% Medicare penalties' }],
-    'https://readmitdocket.paran.app/mcp': [{ name: 'search_readmit_hospitals', description: 'Search CMS Hospital Readmissions Reduction Program (HRRP) Excess Ratios' }]
+    'https://readmitdocket.paran.app/mcp': [{ name: 'search_readmit_hospitals', description: 'Search CMS Hospital Readmissions Reduction Program (HRRP) Excess Ratios' }],
+    'https://infectdocket.paran.app/mcp': [{ name: 'search_hai_hospitals', description: 'Search CMS Healthcare-Associated Infections (HAI) CLABSI, CAUTI, SSI, MRSA & C. diff SIRs' }],
+    'https://maternaldocket.paran.app/mcp': [{ name: 'search_maternal_hospitals', description: 'Search CMS Maternal Health Cesarean (PC-02) & Severe Obstetric Complications (PC-07a/b)' }]
   };
 
   const mockFetch = async (url) => {
@@ -81,7 +83,7 @@ test('listFederatedTools merges tools with server prefixes and tolerates single-
   const { tools, errors } = await listFederatedTools({ servers: SERVERS, env: {}, fetchImpl: mockFetch });
   assert.equal(errors.length, 1);
   assert.equal(errors[0].server, 'safedocket');
-  assert.equal(tools.length, 31);
+  assert.equal(tools.length, 33);
   assert.ok(tools.some((t) => t.name === 'cleardocket_search_510k' && t.description.startsWith('[ClearDocket]')));
   assert.ok(tools.some((t) => t.name === 'awarddocket_list_expiring_recompetes' && t.description.startsWith('[AwardDocket]')));
   assert.ok(tools.some((t) => t.name === 'tradedocket_screen_counterparty' && t.description.startsWith('[TradeDocket]')));
@@ -110,6 +112,8 @@ test('listFederatedTools merges tools with server prefixes and tolerates single-
   assert.ok(tools.some((t) => t.name === 'rebuilddocket_search_rebuild_projects' && t.description.startsWith('[RebuildDocket]')));
   assert.ok(tools.some((t) => t.name === 'penaltydocket_search_hac_penalties' && t.description.startsWith('[PenaltyDocket]')));
   assert.ok(tools.some((t) => t.name === 'readmitdocket_search_readmit_hospitals' && t.description.startsWith('[ReadmitDocket]')));
+  assert.ok(tools.some((t) => t.name === 'infectdocket_search_hai_hospitals' && t.description.startsWith('[InfectDocket]')));
+  assert.ok(tools.some((t) => t.name === 'maternaldocket_search_maternal_hospitals' && t.description.startsWith('[MaternalDocket]')));
 });
 
 test('tools/call strips prefix, attaches matching per-server API key, and forwards arguments', async () => {
