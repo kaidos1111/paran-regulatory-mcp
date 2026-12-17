@@ -1,0 +1,1315 @@
+{
+  "schemaVersion": "1.0.0",
+  "generatedAt": "2026-12-17",
+  "directoryUrl": "https://cleardocket.paran.app/directory",
+  "repositoryUrl": "https://github.com/kaidos1111/paran-regulatory-mcp",
+  "license": "MIT",
+  "counts": {
+    "total": 67,
+    "mcpServers": 46,
+    "browserVaults": 21,
+    "federatedTools": 228
+  },
+  "categories": [
+    {
+      "id": "fda-life-sciences",
+      "label": "FDA & Life Sciences Intelligence",
+      "count": 5
+    },
+    {
+      "id": "cms-healthcare",
+      "label": "CMS Medicare Hospital & Post-Acute Care",
+      "count": 26
+    },
+    {
+      "id": "govcon-finance-sanctions",
+      "label": "GovCon, SEC, Finance & Sanctions",
+      "count": 6
+    },
+    {
+      "id": "safety-fema-climate",
+      "label": "Safety, Cyber, FEMA & Climate",
+      "count": 9
+    },
+    {
+      "id": "devsecops-vaults",
+      "label": "Zero-Upload Browser DevSecOps & Legal Vaults",
+      "count": 21
+    }
+  ],
+  "apps": [
+    {
+      "slug": "ascdocket",
+      "name": "ASCDocket",
+      "type": "mcp",
+      "category": "cms-healthcare",
+      "host": "ascdocket.paran.app",
+      "url": "https://ascdocket.paran.app",
+      "pricingUrl": "https://ascdocket.paran.app/pricing",
+      "mcpUrl": "https://ascdocket.paran.app/mcp",
+      "registryName": "app.paran.ascdocket/ascdocket",
+      "toolCount": 5,
+      "summary": "Search Medicare Ambulatory Surgical Centers by ASC-1..ASC-19 complication rates, wrong-site/burn/fall events, OAS CAHPS patient scores, and screen provider networks locally.",
+      "pricing": {
+        "free": "$0",
+        "proMonthlyUsd": 69,
+        "dataPackOneTimeUsd": 149,
+        "teamMonthlyUsd": 249
+      }
+    },
+    {
+      "slug": "awarddocket",
+      "name": "AwardDocket",
+      "type": "mcp",
+      "category": "govcon-finance-sanctions",
+      "host": "awarddocket.paran.app",
+      "url": "https://awarddocket.paran.app",
+      "pricingUrl": "https://awarddocket.paran.app/pricing",
+      "mcpUrl": "https://awarddocket.paran.app/mcp",
+      "registryName": "app.paran.awarddocket/awarddocket",
+      "toolCount": 5,
+      "summary": "Search USAspending.gov federal contracts, 12-month expiring recompete opportunities, and prime contractor rankings.",
+      "pricing": {
+        "free": "$0",
+        "proMonthlyUsd": 99,
+        "dataPackOneTimeUsd": 199,
+        "teamMonthlyUsd": 299
+      }
+    },
+    {
+      "slug": "bankdocket",
+      "name": "BankDocket",
+      "type": "mcp",
+      "category": "govcon-finance-sanctions",
+      "host": "bankdocket.paran.app",
+      "url": "https://bankdocket.paran.app",
+      "pricingUrl": "https://bankdocket.paran.app/pricing",
+      "mcpUrl": "https://bankdocket.paran.app/mcp",
+      "registryName": "app.paran.bankdocket/bankdocket",
+      "toolCount": 5,
+      "summary": "Search FDIC Call Report capital ratios, compare U.S. banks side-by-side, inspect Failed Bank List records, and screen treasury counterparty cash concentrations locally.",
+      "pricing": {
+        "free": "$0",
+        "proMonthlyUsd": 79,
+        "dataPackOneTimeUsd": 149,
+        "teamMonthlyUsd": 249
+      }
+    },
+    {
+      "slug": "carbondocket",
+      "name": "CarbonDocket",
+      "type": "mcp",
+      "category": "safety-fema-climate",
+      "host": "carbondocket.paran.app",
+      "url": "https://carbondocket.paran.app",
+      "pricingUrl": "https://carbondocket.paran.app/pricing",
+      "mcpUrl": "https://carbondocket.paran.app/mcp",
+      "registryName": "app.paran.carbondocket/carbondocket",
+      "toolCount": 5,
+      "summary": "Search U.S. EPA GHGRP facility Scope 1 CO2e, methane intensity, parent corporate emissions rollups, and screen Scope 3 suppliers locally.",
+      "pricing": {
+        "free": "$0",
+        "proMonthlyUsd": 69,
+        "dataPackOneTimeUsd": 149,
+        "teamMonthlyUsd": 249
+      }
+    },
+    {
+      "slug": "caredocket",
+      "name": "CareDocket",
+      "type": "mcp",
+      "category": "cms-healthcare",
+      "host": "caredocket.paran.app",
+      "url": "https://caredocket.paran.app",
+      "pricingUrl": "https://caredocket.paran.app/pricing",
+      "mcpUrl": "https://caredocket.paran.app/mcp",
+      "registryName": "app.paran.caredocket/caredocket",
+      "toolCount": 5,
+      "summary": "Compare U.S. hospital quality ratings, mortality, safety, and readmissions across 5,400+ CMS hospitals with a zero-upload browser screener.",
+      "pricing": {
+        "free": "$0",
+        "proMonthlyUsd": 79,
+        "dataPackOneTimeUsd": 149,
+        "teamMonthlyUsd": 249
+      }
+    },
+    {
+      "slug": "cleardocket",
+      "name": "ClearDocket",
+      "type": "mcp",
+      "category": "fda-life-sciences",
+      "host": "cleardocket.paran.app",
+      "url": "https://cleardocket.paran.app",
+      "pricingUrl": "https://cleardocket.paran.app/pricing",
+      "mcpUrl": "https://cleardocket.paran.app/mcp",
+      "registryName": "app.paran.cleardocket/cleardocket",
+      "toolCount": 4,
+      "summary": "Search U.S. FDA 510(k) device clearances, Class I–III recalls, enforcement actions, and MAUDE adverse-event trends.",
+      "pricing": {
+        "free": "$0",
+        "proMonthlyUsd": 49,
+        "dataPackOneTimeUsd": 149,
+        "teamMonthlyUsd": 149
+      }
+    },
+    {
+      "slug": "cyberdocket",
+      "name": "CyberDocket",
+      "type": "mcp",
+      "category": "safety-fema-climate",
+      "host": "cyberdocket.paran.app",
+      "url": "https://cyberdocket.paran.app",
+      "pricingUrl": "https://cyberdocket.paran.app/pricing",
+      "mcpUrl": "https://cyberdocket.paran.app/mcp",
+      "registryName": "app.paran.cyberdocket/cyberdocket",
+      "toolCount": 5,
+      "summary": "Search all CISA Known Exploited Vulnerabilities enriched with FIRST.org EPSS probabilities and screen vendor stacks locally in your browser.",
+      "pricing": {
+        "free": "$0",
+        "proMonthlyUsd": 49,
+        "dataPackOneTimeUsd": 99,
+        "teamMonthlyUsd": 199
+      }
+    },
+    {
+      "slug": "disasterdocket",
+      "name": "DisasterDocket",
+      "type": "mcp",
+      "category": "safety-fema-climate",
+      "host": "disasterdocket.paran.app",
+      "url": "https://disasterdocket.paran.app",
+      "pricingUrl": "https://disasterdocket.paran.app/pricing",
+      "mcpUrl": "https://disasterdocket.paran.app/mcp",
+      "registryName": "app.paran.disasterdocket/disasterdocket",
+      "toolCount": 5,
+      "summary": "Search U.S. FEMA disaster declarations, Public Assistance & IHP obligated dollars, state risk scorecards, and screen properties locally.",
+      "pricing": {
+        "free": "$0",
+        "proMonthlyUsd": 59,
+        "dataPackOneTimeUsd": 129,
+        "teamMonthlyUsd": 199
+      }
+    },
+    {
+      "slug": "filingdocket",
+      "name": "FilingDocket",
+      "type": "mcp",
+      "category": "govcon-finance-sanctions",
+      "host": "filingdocket.paran.app",
+      "url": "https://filingdocket.paran.app",
+      "pricingUrl": "https://filingdocket.paran.app/pricing",
+      "mcpUrl": "https://filingdocket.paran.app/mcp",
+      "registryName": "app.paran.filingdocket/filingdocket",
+      "toolCount": 5,
+      "summary": "Search U.S. SEC EDGAR Form 8-K material events, Form 4 insider trades, 10-K/10-Q, and 13F institutional disclosures.",
+      "pricing": {
+        "free": "$0",
+        "proMonthlyUsd": 49,
+        "dataPackOneTimeUsd": 99,
+        "teamMonthlyUsd": 149
+      }
+    },
+    {
+      "slug": "finedocket",
+      "name": "FineDocket",
+      "type": "mcp",
+      "category": "cms-healthcare",
+      "host": "finedocket.paran.app",
+      "url": "https://finedocket.paran.app",
+      "pricingUrl": "https://finedocket.paran.app/pricing",
+      "mcpUrl": "https://finedocket.paran.app/mcp",
+      "registryName": "app.paran.finedocket/finedocket",
+      "toolCount": 5,
+      "summary": "Search CMS Nursing Home Civil Money Penalties (CMP), fine totals, and Medicare payment denial histories across U.S. skilled nursing facilities.",
+      "pricing": {
+        "free": "$0",
+        "proMonthlyUsd": 69,
+        "dataPackOneTimeUsd": 149,
+        "teamMonthlyUsd": 149
+      }
+    },
+    {
+      "slug": "firedocket",
+      "name": "FireDocket",
+      "type": "mcp",
+      "category": "safety-fema-climate",
+      "host": "firedocket.paran.app",
+      "url": "https://firedocket.paran.app",
+      "pricingUrl": "https://firedocket.paran.app/pricing",
+      "mcpUrl": "https://firedocket.paran.app/mcp",
+      "registryName": "app.paran.firedocket/firedocket",
+      "toolCount": 5,
+      "summary": "Track FY2022–FY2025 FEMA AFG, SAFER, FP&S, and preparedness grant awards, funded municipal agencies, state benchmarks, and zero-upload vendor screening.",
+      "pricing": {
+        "free": "$0",
+        "proMonthlyUsd": 69,
+        "dataPackOneTimeUsd": 149,
+        "teamMonthlyUsd": 149
+      }
+    },
+    {
+      "slug": "fleetdocket",
+      "name": "FleetDocket",
+      "type": "mcp",
+      "category": "safety-fema-climate",
+      "host": "fleetdocket.paran.app",
+      "url": "https://fleetdocket.paran.app",
+      "pricingUrl": "https://fleetdocket.paran.app/pricing",
+      "mcpUrl": "https://fleetdocket.paran.app/mcp",
+      "registryName": "app.paran.fleetdocket/fleetdocket",
+      "toolCount": 5,
+      "summary": "Search U.S. NHTSA safety recalls, Do-Not-Drive and Park-Outside fire warnings, affected OEM units, and screen fleet rosters locally.",
+      "pricing": {
+        "free": "$0",
+        "proMonthlyUsd": 59,
+        "dataPackOneTimeUsd": 129,
+        "teamMonthlyUsd": 199
+      }
+    },
+    {
+      "slug": "flooddocket",
+      "name": "FloodDocket",
+      "type": "mcp",
+      "category": "safety-fema-climate",
+      "host": "flooddocket.paran.app",
+      "url": "https://flooddocket.paran.app",
+      "pricingUrl": "https://flooddocket.paran.app/pricing",
+      "mcpUrl": "https://flooddocket.paran.app/mcp",
+      "registryName": "app.paran.flooddocket/flooddocket",
+      "toolCount": 5,
+      "summary": "Check FEMA NFIP Community Status Book sanctions, non-participating jurisdictions, CRS flood insurance discounts, and HMGP mitigation grants.",
+      "pricing": {
+        "free": "$0",
+        "proMonthlyUsd": 59,
+        "dataPackOneTimeUsd": 129,
+        "teamMonthlyUsd": 199
+      }
+    },
+    {
+      "slug": "fooddocket",
+      "name": "FoodDocket",
+      "type": "mcp",
+      "category": "fda-life-sciences",
+      "host": "fooddocket.paran.app",
+      "url": "https://fooddocket.paran.app",
+      "pricingUrl": "https://fooddocket.paran.app/pricing",
+      "mcpUrl": "https://fooddocket.paran.app/mcp",
+      "registryName": "app.paran.fooddocket/fooddocket",
+      "toolCount": 5,
+      "summary": "Search U.S. FDA food recalls, Class I Listeria/Salmonella/allergen hazards, and screen private food vendor & ingredient rosters locally.",
+      "pricing": {
+        "free": "$0",
+        "proMonthlyUsd": 59,
+        "dataPackOneTimeUsd": 129,
+        "teamMonthlyUsd": 199
+      }
+    },
+    {
+      "slug": "grantdocket",
+      "name": "GrantDocket",
+      "type": "mcp",
+      "category": "govcon-finance-sanctions",
+      "host": "grantdocket.paran.app",
+      "url": "https://grantdocket.paran.app",
+      "pricingUrl": "https://grantdocket.paran.app/pricing",
+      "mcpUrl": "https://grantdocket.paran.app/mcp",
+      "registryName": "app.paran.grantdocket/grantdocket",
+      "toolCount": 5,
+      "summary": "Search NIH RePORTER FY2025–FY2026 SBIR/STTR and R01 biotech research grants (zero personal PII).",
+      "pricing": {
+        "free": "$0",
+        "proMonthlyUsd": 99,
+        "dataPackOneTimeUsd": 199,
+        "teamMonthlyUsd": 299
+      }
+    },
+    {
+      "slug": "homedocket",
+      "name": "HomeDocket",
+      "type": "mcp",
+      "category": "cms-healthcare",
+      "host": "homedocket.paran.app",
+      "url": "https://homedocket.paran.app",
+      "pricingUrl": "https://homedocket.paran.app/pricing",
+      "mcpUrl": "https://homedocket.paran.app/mcp",
+      "registryName": "app.paran.homedocket/homedocket",
+      "toolCount": 5,
+      "summary": "Search CMS Home Health agencies by 5-star rating, PY2026 HHVBP payment adjustments, HHCAHPS survey scores, readmissions, and screen referral networks locally.",
+      "pricing": {
+        "free": "$0",
+        "proMonthlyUsd": 69,
+        "dataPackOneTimeUsd": 149,
+        "teamMonthlyUsd": 249
+      }
+    },
+    {
+      "slug": "hospicedocket",
+      "name": "HospiceDocket",
+      "type": "mcp",
+      "category": "cms-healthcare",
+      "host": "hospicedocket.paran.app",
+      "url": "https://hospicedocket.paran.app",
+      "pricingUrl": "https://hospicedocket.paran.app/pricing",
+      "mcpUrl": "https://hospicedocket.paran.app/mcp",
+      "registryName": "app.paran.hospicedocket/hospicedocket",
+      "toolCount": 5,
+      "summary": "Search Medicare hospice providers by Hospice Care Index (HCI), early live discharge rates, nursing visit gaps, CAHPS caregiver ratings, and screen networks locally.",
+      "pricing": {
+        "free": "$0",
+        "proMonthlyUsd": 69,
+        "dataPackOneTimeUsd": 149,
+        "teamMonthlyUsd": 249
+      }
+    },
+    {
+      "slug": "imagingdocket",
+      "name": "ImagingDocket",
+      "type": "mcp",
+      "category": "cms-healthcare",
+      "host": "imagingdocket.paran.app",
+      "url": "https://imagingdocket.paran.app",
+      "pricingUrl": "https://imagingdocket.paran.app/pricing",
+      "mcpUrl": "https://imagingdocket.paran.app/mcp",
+      "registryName": "app.paran.imagingdocket/imagingdocket",
+      "toolCount": 5,
+      "summary": "Search CMS Outpatient Imaging Efficiency hospitals for OP-10 Abdomen CT double-scan contrast utilization and OP-39 breast cancer screening recall rates.",
+      "pricing": {
+        "free": "$0",
+        "proMonthlyUsd": 69,
+        "dataPackOneTimeUsd": 149,
+        "teamMonthlyUsd": 149
+      }
+    },
+    {
+      "slug": "infectdocket",
+      "name": "InfectDocket",
+      "type": "mcp",
+      "category": "cms-healthcare",
+      "host": "infectdocket.paran.app",
+      "url": "https://infectdocket.paran.app",
+      "pricingUrl": "https://infectdocket.paran.app/pricing",
+      "mcpUrl": "https://infectdocket.paran.app/mcp",
+      "registryName": "app.paran.infectdocket/infectdocket",
+      "toolCount": 5,
+      "summary": "Search CMS Hospital HAI Standardized Infection Ratios across CLABSI, CAUTI, SSI Colon, SSI Hysterectomy, MRSA, and C. diff for 4,700+ U.S. hospitals.",
+      "pricing": {
+        "free": "$0",
+        "proMonthlyUsd": 69,
+        "dataPackOneTimeUsd": 149,
+        "teamMonthlyUsd": 149
+      }
+    },
+    {
+      "slug": "ltacdocket",
+      "name": "LtacDocket",
+      "type": "mcp",
+      "category": "cms-healthcare",
+      "host": "ltacdocket.paran.app",
+      "url": "https://ltacdocket.paran.app",
+      "pricingUrl": "https://ltacdocket.paran.app/pricing",
+      "mcpUrl": "https://ltacdocket.paran.app/mcp",
+      "registryName": "app.paran.ltacdocket/ltacdocket",
+      "toolCount": 5,
+      "summary": "Track CMS Long-Term Care Hospital (LTCH/LTAC) CLABSI, CAUTI, C. diff SIRs, ventilator liberation, readmissions, MSPB, and zero-upload network screening.",
+      "pricing": {
+        "free": "$0",
+        "proMonthlyUsd": 69,
+        "dataPackOneTimeUsd": 149,
+        "teamMonthlyUsd": 149
+      }
+    },
+    {
+      "slug": "maternaldocket",
+      "name": "MaternalDocket",
+      "type": "mcp",
+      "category": "cms-healthcare",
+      "host": "maternaldocket.paran.app",
+      "url": "https://maternaldocket.paran.app",
+      "pricingUrl": "https://maternaldocket.paran.app/pricing",
+      "mcpUrl": "https://maternaldocket.paran.app/mcp",
+      "registryName": "app.paran.maternaldocket/maternaldocket",
+      "toolCount": 5,
+      "summary": "Search CMS Maternal Health PC-02 Cesarean rates, PC-07a/b Severe Obstetric Complications, and SM-7 Maternal Morbidity participation across 4,400+ U.S. hospitals.",
+      "pricing": {
+        "free": "$0",
+        "proMonthlyUsd": 69,
+        "dataPackOneTimeUsd": 149,
+        "teamMonthlyUsd": 149
+      }
+    },
+    {
+      "slug": "meatdocket",
+      "name": "MeatDocket",
+      "type": "mcp",
+      "category": "fda-life-sciences",
+      "host": "meatdocket.paran.app",
+      "url": "https://meatdocket.paran.app",
+      "pricingUrl": "https://meatdocket.paran.app/pricing",
+      "mcpUrl": "https://meatdocket.paran.app/mcp",
+      "registryName": "app.paran.meatdocket/meatdocket",
+      "toolCount": 5,
+      "summary": "Search U.S. USDA FSIS meat, poultry, and egg recalls, outbreak alerts, Listeria/Salmonella hazards, and screen suppliers locally.",
+      "pricing": {
+        "free": "$0",
+        "proMonthlyUsd": 59,
+        "dataPackOneTimeUsd": 129,
+        "teamMonthlyUsd": 199
+      }
+    },
+    {
+      "slug": "mitigatedocket",
+      "name": "MitigateDocket",
+      "type": "mcp",
+      "category": "safety-fema-climate",
+      "host": "mitigatedocket.paran.app",
+      "url": "https://mitigatedocket.paran.app",
+      "pricingUrl": "https://mitigatedocket.paran.app/pricing",
+      "mcpUrl": "https://mitigatedocket.paran.app/mcp",
+      "registryName": "app.paran.mitigatedocket/mitigatedocket",
+      "toolCount": 5,
+      "summary": "Track all 37,000+ OpenFEMA Hazard Mitigation Plan statuses, expired jurisdictions ineligible for BRIC/HMGP grants, and upcoming 18-month RFP windows.",
+      "pricing": {
+        "free": "$0",
+        "proMonthlyUsd": 69,
+        "dataPackOneTimeUsd": 149,
+        "teamMonthlyUsd": 149
+      }
+    },
+    {
+      "slug": "oasdocket",
+      "name": "OasDocket",
+      "type": "mcp",
+      "category": "cms-healthcare",
+      "host": "oasdocket.paran.app",
+      "url": "https://oasdocket.paran.app",
+      "pricingUrl": "https://oasdocket.paran.app/pricing",
+      "mcpUrl": "https://oasdocket.paran.app/mcp",
+      "registryName": "app.paran.oasdocket/oasdocket",
+      "toolCount": 5,
+      "summary": "Search CMS OAS CAHPS hospital outpatient Top-Box 9-10 ratings, recommendation scores, and 5 linear mean scores.",
+      "pricing": {
+        "free": "$0",
+        "proMonthlyUsd": 69,
+        "dataPackOneTimeUsd": 149,
+        "teamMonthlyUsd": 149
+      }
+    },
+    {
+      "slug": "penaltydocket",
+      "name": "PenaltyDocket",
+      "type": "mcp",
+      "category": "cms-healthcare",
+      "host": "penaltydocket.paran.app",
+      "url": "https://penaltydocket.paran.app",
+      "pricingUrl": "https://penaltydocket.paran.app/pricing",
+      "mcpUrl": "https://penaltydocket.paran.app/mcp",
+      "registryName": "app.paran.penaltydocket/penaltydocket",
+      "toolCount": 5,
+      "summary": "Search Medicare HAC Reduction Program 1% payment penalties, PSI-90 scores, CLABSI/CAUTI/SSI/CDI/MRSA SIRs, and Total HAC Scores across 3,000+ U.S. hospitals.",
+      "pricing": {
+        "free": "$0",
+        "proMonthlyUsd": 69,
+        "dataPackOneTimeUsd": 149,
+        "teamMonthlyUsd": 149
+      }
+    },
+    {
+      "slug": "pricedocket",
+      "name": "PriceDocket",
+      "type": "mcp",
+      "category": "cms-healthcare",
+      "host": "pricedocket.paran.app",
+      "url": "https://pricedocket.paran.app",
+      "pricingUrl": "https://pricedocket.paran.app/pricing",
+      "mcpUrl": "https://pricedocket.paran.app/mcp",
+      "registryName": "app.paran.pricedocket/pricedocket",
+      "toolCount": 5,
+      "summary": "Analyze CMS Medicare Part D 2020–2024 drug spending, unit price inflation, IRA thresholds, and pharma manufacturers.",
+      "pricing": {
+        "free": "$0",
+        "proMonthlyUsd": 79,
+        "dataPackOneTimeUsd": 149,
+        "teamMonthlyUsd": 249
+      }
+    },
+    {
+      "slug": "psychdocket",
+      "name": "PsychDocket",
+      "type": "mcp",
+      "category": "cms-healthcare",
+      "host": "psychdocket.paran.app",
+      "url": "https://psychdocket.paran.app",
+      "pricingUrl": "https://psychdocket.paran.app/pricing",
+      "mcpUrl": "https://psychdocket.paran.app/mcp",
+      "registryName": "app.paran.psychdocket/psychdocket",
+      "toolCount": 5,
+      "summary": "Search all Medicare Inpatient Psychiatric Facilities by HBIPS restraint/seclusion hours, 30-day readmissions, FAPH follow-up care, and medication continuity.",
+      "pricing": {
+        "free": "$0",
+        "proMonthlyUsd": 69,
+        "dataPackOneTimeUsd": 149,
+        "teamMonthlyUsd": 149
+      }
+    },
+    {
+      "slug": "qipdocket",
+      "name": "QipDocket",
+      "type": "mcp",
+      "category": "cms-healthcare",
+      "host": "qipdocket.paran.app",
+      "url": "https://qipdocket.paran.app",
+      "pricingUrl": "https://qipdocket.paran.app/pricing",
+      "mcpUrl": "https://qipdocket.paran.app/mcp",
+      "registryName": "app.paran.qipdocket/qipdocket",
+      "toolCount": 5,
+      "summary": "Search CMS ESRD QIP PY 2026 Total Performance Scores, payment reduction percentages, 13 measure scores, and dialysis chain benchmarks.",
+      "pricing": {
+        "free": "$0",
+        "proMonthlyUsd": 69,
+        "dataPackOneTimeUsd": 149,
+        "teamMonthlyUsd": 149
+      }
+    },
+    {
+      "slug": "readmitdocket",
+      "name": "ReadmitDocket",
+      "type": "mcp",
+      "category": "cms-healthcare",
+      "host": "readmitdocket.paran.app",
+      "url": "https://readmitdocket.paran.app",
+      "pricingUrl": "https://readmitdocket.paran.app/pricing",
+      "mcpUrl": "https://readmitdocket.paran.app/mcp",
+      "registryName": "app.paran.readmitdocket/readmitdocket",
+      "toolCount": 5,
+      "summary": "Search Medicare HRRP Excess Readmission Ratios across AMI, CABG, COPD, Heart Failure, Hip/Knee, and Pneumonia for 3,055 U.S. hospitals.",
+      "pricing": {
+        "free": "$0",
+        "proMonthlyUsd": 69,
+        "dataPackOneTimeUsd": 149,
+        "teamMonthlyUsd": 149
+      }
+    },
+    {
+      "slug": "rebuilddocket",
+      "name": "RebuildDocket",
+      "type": "mcp",
+      "category": "safety-fema-climate",
+      "host": "rebuilddocket.paran.app",
+      "url": "https://rebuilddocket.paran.app",
+      "pricingUrl": "https://rebuilddocket.paran.app/pricing",
+      "mcpUrl": "https://rebuilddocket.paran.app/mcp",
+      "registryName": "app.paran.rebuilddocket/rebuilddocket",
+      "toolCount": 5,
+      "summary": "Track FEMA Public Assistance obligated USD, municipal/utility/school disaster rebuild pipelines, disasters, and zero-upload customer territory screening.",
+      "pricing": {
+        "free": "$0",
+        "proMonthlyUsd": 69,
+        "dataPackOneTimeUsd": 149,
+        "teamMonthlyUsd": 149
+      }
+    },
+    {
+      "slug": "rehabdocket",
+      "name": "RehabDocket",
+      "type": "mcp",
+      "category": "cms-healthcare",
+      "host": "rehabdocket.paran.app",
+      "url": "https://rehabdocket.paran.app",
+      "pricingUrl": "https://rehabdocket.paran.app/pricing",
+      "mcpUrl": "https://rehabdocket.paran.app/mcp",
+      "registryName": "app.paran.rehabdocket/rehabdocket",
+      "toolCount": 5,
+      "summary": "Search all Medicare Inpatient Rehabilitation Facilities (IRFs) by Discharge to Community rate, readmissions, CAUTI/CDI SIRs, MSPB efficiency, and diagnosis case-mix.",
+      "pricing": {
+        "free": "$0",
+        "proMonthlyUsd": 69,
+        "dataPackOneTimeUsd": 149,
+        "teamMonthlyUsd": 149
+      }
+    },
+    {
+      "slug": "renaldocket",
+      "name": "RenalDocket",
+      "type": "mcp",
+      "category": "cms-healthcare",
+      "host": "renaldocket.paran.app",
+      "url": "https://renaldocket.paran.app",
+      "pricingUrl": "https://renaldocket.paran.app/pricing",
+      "mcpUrl": "https://renaldocket.paran.app/mcp",
+      "registryName": "app.paran.renaldocket/renaldocket",
+      "toolCount": 5,
+      "summary": "Search CMS Dialysis Facility Compare 5-star ratings, mortality/readmission outliers, infection SIR, chain scorecards, and screen networks locally.",
+      "pricing": {
+        "free": "$0",
+        "proMonthlyUsd": 69,
+        "dataPackOneTimeUsd": 149,
+        "teamMonthlyUsd": 249
+      }
+    },
+    {
+      "slug": "revisitdocket",
+      "name": "RevisitDocket",
+      "type": "mcp",
+      "category": "cms-healthcare",
+      "host": "revisitdocket.paran.app",
+      "url": "https://revisitdocket.paran.app",
+      "pricingUrl": "https://revisitdocket.paran.app/pricing",
+      "mcpUrl": "https://revisitdocket.paran.app/mcp",
+      "registryName": "app.paran.revisitdocket/revisitdocket",
+      "toolCount": 5,
+      "summary": "Search CMS Unplanned Hospital Visits, EDAC return days, Hybrid HWR, outpatient colonoscopy/chemo/surgery revisits, and 30-day readmissions.",
+      "pricing": {
+        "free": "$0",
+        "proMonthlyUsd": 69,
+        "dataPackOneTimeUsd": 149,
+        "teamMonthlyUsd": 149
+      }
+    },
+    {
+      "slug": "ruledocket",
+      "name": "RuleDocket",
+      "type": "mcp",
+      "category": "govcon-finance-sanctions",
+      "host": "ruledocket.paran.app",
+      "url": "https://ruledocket.paran.app",
+      "pricingUrl": "https://ruledocket.paran.app/pricing",
+      "mcpUrl": "https://ruledocket.paran.app/mcp",
+      "registryName": "app.paran.ruledocket/ruledocket",
+      "toolCount": 5,
+      "summary": "Search U.S. Federal Register Final Rules, Proposed Rules, public comment closing dates, and CFR obligations with a browser-local zero-upload matcher.",
+      "pricing": {
+        "free": "$0",
+        "proMonthlyUsd": 59,
+        "dataPackOneTimeUsd": 129,
+        "teamMonthlyUsd": 199
+      }
+    },
+    {
+      "slug": "rxdocket",
+      "name": "RxDocket",
+      "type": "mcp",
+      "category": "fda-life-sciences",
+      "host": "rxdocket.paran.app",
+      "url": "https://rxdocket.paran.app",
+      "pricingUrl": "https://rxdocket.paran.app/pricing",
+      "mcpUrl": "https://rxdocket.paran.app/mcp",
+      "registryName": "app.paran.rxdocket/rxdocket",
+      "toolCount": 4,
+      "summary": "Track U.S. FDA drug shortages, pharma recalls, Drugs@FDA approvals, and FAERS safety signals.",
+      "pricing": {
+        "free": "$0",
+        "proMonthlyUsd": 49,
+        "dataPackOneTimeUsd": 149,
+        "teamMonthlyUsd": 149
+      }
+    },
+    {
+      "slug": "safedocket",
+      "name": "SafeDocket",
+      "type": "mcp",
+      "category": "safety-fema-climate",
+      "host": "safedocket.paran.app",
+      "url": "https://safedocket.paran.app",
+      "pricingUrl": "https://safedocket.paran.app/pricing",
+      "mcpUrl": "https://safedocket.paran.app/mcp",
+      "registryName": "app.paran.safedocket/safedocket",
+      "toolCount": 5,
+      "summary": "Monitor U.S. CPSC SaferProducts & openFDA Class I product and food recalls with zero-upload SKU screening.",
+      "pricing": {
+        "free": "$0",
+        "proMonthlyUsd": 49,
+        "dataPackOneTimeUsd": 99,
+        "teamMonthlyUsd": 149
+      }
+    },
+    {
+      "slug": "safetydocket",
+      "name": "SafetyDocket",
+      "type": "mcp",
+      "category": "cms-healthcare",
+      "host": "safetydocket.paran.app",
+      "url": "https://safetydocket.paran.app",
+      "pricingUrl": "https://safetydocket.paran.app/pricing",
+      "mcpUrl": "https://safetydocket.paran.app/mcp",
+      "registryName": "app.paran.safetydocket/safetydocket",
+      "toolCount": 5,
+      "summary": "Search CMS PSI-90 patient safety composite, ISCMR surgical mortality, hip/knee complications, and 30-day condition mortality across 4,700+ U.S. hospitals.",
+      "pricing": {
+        "free": "$0",
+        "proMonthlyUsd": 69,
+        "dataPackOneTimeUsd": 149,
+        "teamMonthlyUsd": 149
+      }
+    },
+    {
+      "slug": "sepsisdocket",
+      "name": "SepsisDocket",
+      "type": "mcp",
+      "category": "cms-healthcare",
+      "host": "sepsisdocket.paran.app",
+      "url": "https://sepsisdocket.paran.app",
+      "pricingUrl": "https://sepsisdocket.paran.app/pricing",
+      "mcpUrl": "https://sepsisdocket.paran.app/mcp",
+      "registryName": "app.paran.sepsisdocket/sepsisdocket",
+      "toolCount": 5,
+      "summary": "Search CMS SEP-1 sepsis care compliance, 3-hour shock bundles, ED wait times (OP-18b), and Left Without Being Seen (OP-22) across 4,600+ U.S. hospitals.",
+      "pricing": {
+        "free": "$0",
+        "proMonthlyUsd": 69,
+        "dataPackOneTimeUsd": 149,
+        "teamMonthlyUsd": 149
+      }
+    },
+    {
+      "slug": "snfdocket",
+      "name": "SnfDocket",
+      "type": "mcp",
+      "category": "cms-healthcare",
+      "host": "snfdocket.paran.app",
+      "url": "https://snfdocket.paran.app",
+      "pricingUrl": "https://snfdocket.paran.app/pricing",
+      "mcpUrl": "https://snfdocket.paran.app/mcp",
+      "registryName": "app.paran.snfdocket/snfdocket",
+      "toolCount": 5,
+      "summary": "Search CMS Care Compare nursing home 5-star ratings, Special Focus & abuse flags, fines, staffing turnover, corporate chain rollups, and screen SNF networks locally.",
+      "pricing": {
+        "free": "$0",
+        "proMonthlyUsd": 69,
+        "dataPackOneTimeUsd": 149,
+        "teamMonthlyUsd": 249
+      }
+    },
+    {
+      "slug": "snfvbpdocket",
+      "name": "SnfVbpDocket",
+      "type": "mcp",
+      "category": "cms-healthcare",
+      "host": "snfvbpdocket.paran.app",
+      "url": "https://snfvbpdocket.paran.app",
+      "pricingUrl": "https://snfvbpdocket.paran.app/pricing",
+      "mcpUrl": "https://snfvbpdocket.paran.app/mcp",
+      "registryName": "app.paran.snfvbpdocket/snfvbpdocket",
+      "toolCount": 5,
+      "summary": "Search CMS FY 2027 SNF VBP incentive payment multipliers, performance scores, and 8 expanded nursing home quality measures.",
+      "pricing": {
+        "free": "$0",
+        "proMonthlyUsd": 69,
+        "dataPackOneTimeUsd": 149,
+        "teamMonthlyUsd": 149
+      }
+    },
+    {
+      "slug": "spenddocket",
+      "name": "SpendDocket",
+      "type": "mcp",
+      "category": "cms-healthcare",
+      "host": "spenddocket.paran.app",
+      "url": "https://spenddocket.paran.app",
+      "pricingUrl": "https://spenddocket.paran.app/pricing",
+      "mcpUrl": "https://spenddocket.paran.app/mcp",
+      "registryName": "app.paran.spenddocket/spenddocket",
+      "toolCount": 5,
+      "summary": "Analyze hospital episode spending ratios, prior-3d, index inpatient, and post-30d SNF, Home Health, readmission, and carrier costs across U.S. hospitals.",
+      "pricing": {
+        "free": "$0",
+        "proMonthlyUsd": 69,
+        "dataPackOneTimeUsd": 149,
+        "teamMonthlyUsd": 149
+      }
+    },
+    {
+      "slug": "surveydocket",
+      "name": "SurveyDocket",
+      "type": "mcp",
+      "category": "cms-healthcare",
+      "host": "surveydocket.paran.app",
+      "url": "https://surveydocket.paran.app",
+      "pricingUrl": "https://surveydocket.paran.app/pricing",
+      "mcpUrl": "https://surveydocket.paran.app/mcp",
+      "registryName": "app.paran.surveydocket/surveydocket",
+      "toolCount": 5,
+      "summary": "Search CMS HCAHPS Summary Star Ratings, 11 patient experience domain stars, Top-Box 9-10 overall rating percentages, and hospital recommendation rates.",
+      "pricing": {
+        "free": "$0",
+        "proMonthlyUsd": 69,
+        "dataPackOneTimeUsd": 149,
+        "teamMonthlyUsd": 149
+      }
+    },
+    {
+      "slug": "tradedocket",
+      "name": "TradeDocket",
+      "type": "mcp",
+      "category": "govcon-finance-sanctions",
+      "host": "tradedocket.paran.app",
+      "url": "https://tradedocket.paran.app",
+      "pricingUrl": "https://tradedocket.paran.app/pricing",
+      "mcpUrl": "https://tradedocket.paran.app/mcp",
+      "registryName": "app.paran.tradedocket/tradedocket",
+      "toolCount": 5,
+      "summary": "Screen counterparties against U.S. BIS Entity List, OFAC Corporate SDN, ITAR Debarred, and Federal Register export control notices — zero-upload batch screening, Data Packs, and MCP server.",
+      "pricing": {
+        "free": "$0",
+        "proMonthlyUsd": 49,
+        "dataPackOneTimeUsd": 149,
+        "teamMonthlyUsd": 199
+      }
+    },
+    {
+      "slug": "trialdocket",
+      "name": "TrialDocket",
+      "type": "mcp",
+      "category": "fda-life-sciences",
+      "host": "trialdocket.paran.app",
+      "url": "https://trialdocket.paran.app",
+      "pricingUrl": "https://trialdocket.paran.app/pricing",
+      "mcpUrl": "https://trialdocket.paran.app/mcp",
+      "registryName": "app.paran.trialdocket/trialdocket",
+      "toolCount": 5,
+      "summary": "Track NIH ClinicalTrials.gov Phase 2/3 catalysts, trial terminations, and sponsor pipelines.",
+      "pricing": {
+        "free": "$0",
+        "proMonthlyUsd": 79,
+        "dataPackOneTimeUsd": 199,
+        "teamMonthlyUsd": 199
+      }
+    },
+    {
+      "slug": "valuedocket",
+      "name": "ValueDocket",
+      "type": "mcp",
+      "category": "cms-healthcare",
+      "host": "valuedocket.paran.app",
+      "url": "https://valuedocket.paran.app",
+      "pricingUrl": "https://valuedocket.paran.app/pricing",
+      "mcpUrl": "https://valuedocket.paran.app/mcp",
+      "registryName": "app.paran.valuedocket/valuedocket",
+      "toolCount": 5,
+      "summary": "Compare hospital episode payments and clinical value of care for Heart Attack (AMI), Heart Failure, Pneumonia, and Hip/Knee Replacement across 4,700+ hospitals.",
+      "pricing": {
+        "free": "$0",
+        "proMonthlyUsd": 69,
+        "dataPackOneTimeUsd": 149,
+        "teamMonthlyUsd": 149
+      }
+    },
+    {
+      "slug": "vaultaudit",
+      "name": "VaultAudit",
+      "type": "vault",
+      "category": "devsecops-vaults",
+      "host": "vaultaudit.paran.app",
+      "url": "https://vaultaudit.paran.app",
+      "pricingUrl": "https://vaultaudit.paran.app/pricing",
+      "mcpUrl": null,
+      "registryName": null,
+      "toolCount": 0,
+      "summary": "Reconcile HR termination rosters vs system user exports into 3-sheet Excel (.xlsx) SOC2 audit workbooks, diff IAM policies, and sign SHA-256 evidence packets locally in browser RAM.",
+      "pricing": {
+        "free": "$0",
+        "proMonthlyUsd": 29,
+        "teamMonthlyUsd": 99,
+        "lifetimeUsd": 79
+      }
+    },
+    {
+      "slug": "vaultcsp",
+      "name": "VaultCSP",
+      "type": "vault",
+      "category": "devsecops-vaults",
+      "host": "vaultcsp.paran.app",
+      "url": "https://vaultcsp.paran.app",
+      "pricingUrl": "https://vaultcsp.paran.app/pricing",
+      "mcpUrl": null,
+      "registryName": null,
+      "toolCount": 0,
+      "summary": "Audit Content-Security-Policy, JSONP CDN script bypasses, unsafe-inline/eval, HSTS, COOP/COEP, CORS wildcard credentials, and cookie flags 100% locally in browser RAM.",
+      "pricing": {
+        "free": "$0",
+        "proMonthlyUsd": 29,
+        "teamMonthlyUsd": 79,
+        "lifetimeUsd": 79
+      }
+    },
+    {
+      "slug": "vaultdiff",
+      "name": "VaultDiff",
+      "type": "vault",
+      "category": "devsecops-vaults",
+      "host": "vaultdiff.paran.app",
+      "url": "https://vaultdiff.paran.app",
+      "pricingUrl": "https://vaultdiff.paran.app/pricing",
+      "mcpUrl": null,
+      "registryName": null,
+      "toolCount": 0,
+      "summary": "Compare Word .docx contracts, redline legal changes, scan 16 B2B risk clauses, and package SHA-256 evidence ZIPs 100% offline in browser RAM.",
+      "pricing": {
+        "free": "$0",
+        "proMonthlyUsd": 29,
+        "teamMonthlyUsd": 99,
+        "lifetimeUsd": 79
+      }
+    },
+    {
+      "slug": "vaultdns",
+      "name": "VaultDNS",
+      "type": "vault",
+      "category": "devsecops-vaults",
+      "host": "vaultdns.paran.app",
+      "url": "https://vaultdns.paran.app",
+      "pricingUrl": "https://vaultdns.paran.app/pricing",
+      "mcpUrl": null,
+      "registryName": null,
+      "toolCount": 0,
+      "summary": "Audit BIND/Cloudflare/Route53 DNS zones, SPF lookup limits, DKIM/DMARC/MTA-STS policies, CAA, DNSSEC & subdomain takeover risks across 32 rules in browser RAM.",
+      "pricing": {
+        "free": "$0",
+        "proMonthlyUsd": 29,
+        "teamMonthlyUsd": 79,
+        "lifetimeUsd": 79
+      }
+    },
+    {
+      "slug": "vaultdocker",
+      "name": "VaultDocker",
+      "type": "vault",
+      "category": "devsecops-vaults",
+      "host": "vaultdocker.paran.app",
+      "url": "https://vaultdocker.paran.app",
+      "pricingUrl": "https://vaultdocker.paran.app/pricing",
+      "mcpUrl": null,
+      "registryName": null,
+      "toolCount": 0,
+      "summary": "Audit Dockerfiles and Docker Compose YAML locally in browser RAM against 32 CIS Docker Benchmark, OWASP Container, and SLSA checks.",
+      "pricing": {
+        "free": "$0",
+        "proMonthlyUsd": 29,
+        "teamMonthlyUsd": 99,
+        "lifetimeUsd": 79
+      }
+    },
+    {
+      "slug": "vaultgha",
+      "name": "VaultGHA",
+      "type": "vault",
+      "category": "devsecops-vaults",
+      "host": "vaultgha.paran.app",
+      "url": "https://vaultgha.paran.app",
+      "pricingUrl": "https://vaultgha.paran.app/pricing",
+      "mcpUrl": null,
+      "registryName": null,
+      "toolCount": 0,
+      "summary": "Audit GitHub Actions workflows (.yml) locally in browser RAM against 32 OWASP CI/CD Top 10, CIS GitHub Benchmark, and SLSA checks.",
+      "pricing": {
+        "free": "$0",
+        "proMonthlyUsd": 29,
+        "teamMonthlyUsd": 99,
+        "lifetimeUsd": 79
+      }
+    },
+    {
+      "slug": "vaultgraphql",
+      "name": "VaultGraphQL",
+      "type": "vault",
+      "category": "devsecops-vaults",
+      "host": "vaultgraphql.paran.app",
+      "url": "https://vaultgraphql.paran.app",
+      "pricingUrl": "https://vaultgraphql.paran.app/pricing",
+      "mcpUrl": null,
+      "registryName": null,
+      "toolCount": 0,
+      "summary": "Audit GraphQL schemas, executable operations, and Apollo Federation subgraphs for missing depth limits, @auth gaps, BOLA Int IDs, SSRF, and mass assignment locally in browser RAM.",
+      "pricing": {
+        "free": "$0",
+        "proMonthlyUsd": 29,
+        "teamMonthlyUsd": 79,
+        "lifetimeUsd": 79
+      }
+    },
+    {
+      "slug": "vaulthelm",
+      "name": "VaultHelm",
+      "type": "vault",
+      "category": "devsecops-vaults",
+      "host": "vaulthelm.paran.app",
+      "url": "https://vaulthelm.paran.app",
+      "pricingUrl": "https://vaulthelm.paran.app/pricing",
+      "mcpUrl": null,
+      "registryName": null,
+      "toolCount": 0,
+      "summary": "Audit Helm Chart values.yaml, Chart.yaml, rendered templates, RBAC ClusterRoles, Pod Security Standards, and image digests locally in browser RAM against 32 CIS & NSA/CISA rules.",
+      "pricing": {
+        "free": "$0",
+        "proMonthlyUsd": 29,
+        "teamMonthlyUsd": 79,
+        "lifetimeUsd": 79
+      }
+    },
+    {
+      "slug": "vaultiam",
+      "name": "VaultIAM",
+      "type": "vault",
+      "category": "devsecops-vaults",
+      "host": "vaultiam.paran.app",
+      "url": "https://vaultiam.paran.app",
+      "pricingUrl": "https://vaultiam.paran.app/pricing",
+      "mcpUrl": null,
+      "registryName": null,
+      "toolCount": 0,
+      "summary": "Audit AWS IAM/SCP, GCP IAM, Azure RBAC, and Kubernetes RBAC locally against CIS, SOC 2 CC6.1, ISO 27001 A.5.15, and MITRE ATT&CK Cloud.",
+      "pricing": {
+        "free": "$0",
+        "proMonthlyUsd": 29,
+        "teamMonthlyUsd": 99,
+        "lifetimeUsd": 79
+      }
+    },
+    {
+      "slug": "vaultjwt",
+      "name": "VaultJWT",
+      "type": "vault",
+      "category": "devsecops-vaults",
+      "host": "vaultjwt.paran.app",
+      "url": "https://vaultjwt.paran.app",
+      "pricingUrl": "https://vaultjwt.paran.app/pricing",
+      "mcpUrl": null,
+      "registryName": null,
+      "toolCount": 0,
+      "summary": "Decode and audit JWTs (alg:none, jku/jwk injection, kid traversal, claim leaks), JWKS private key leaks, and OIDC Discovery metadata 100% locally in browser RAM.",
+      "pricing": {
+        "free": "$0",
+        "proMonthlyUsd": 29,
+        "teamMonthlyUsd": 79,
+        "lifetimeUsd": 79
+      }
+    },
+    {
+      "slug": "vaultkube",
+      "name": "VaultKube",
+      "type": "vault",
+      "category": "devsecops-vaults",
+      "host": "vaultkube.paran.app",
+      "url": "https://vaultkube.paran.app",
+      "pricingUrl": "https://vaultkube.paran.app/pricing",
+      "mcpUrl": null,
+      "registryName": null,
+      "toolCount": 0,
+      "summary": "Audit Kubernetes Deployments, Pods, DaemonSets, Ingress, RBAC & Dockerfiles locally against 32 CIS K8s Benchmark, Pod Security Standards, SOC 2, and MITRE ATT&CK rules.",
+      "pricing": {
+        "free": "$0",
+        "proMonthlyUsd": 29,
+        "teamMonthlyUsd": 99,
+        "lifetimeUsd": 79
+      }
+    },
+    {
+      "slug": "vaultnginx",
+      "name": "VaultNGINX",
+      "type": "vault",
+      "category": "devsecops-vaults",
+      "host": "vaultnginx.paran.app",
+      "url": "https://vaultnginx.paran.app",
+      "pricingUrl": "https://vaultnginx.paran.app/pricing",
+      "mcpUrl": null,
+      "registryName": null,
+      "toolCount": 0,
+      "summary": "Audit nginx.conf and Kubernetes Ingress configs locally in browser RAM against 32 CIS NGINX, OWASP, TLS, and SSRF checks.",
+      "pricing": {
+        "free": "$0",
+        "proMonthlyUsd": 29,
+        "teamMonthlyUsd": 79,
+        "lifetimeUsd": 79
+      }
+    },
+    {
+      "slug": "vaultopenapi",
+      "name": "VaultOpenAPI",
+      "type": "vault",
+      "category": "devsecops-vaults",
+      "host": "vaultopenapi.paran.app",
+      "url": "https://vaultopenapi.paran.app",
+      "pricingUrl": "https://vaultopenapi.paran.app/pricing",
+      "mcpUrl": null,
+      "registryName": null,
+      "toolCount": 0,
+      "summary": "Audit OpenAPI 3.0/3.1 and Swagger specs for OWASP API Security Top 10 (BOLA, Broken Auth, Mass Assignment, SSRF, Missing Rate Limits) locally in browser RAM.",
+      "pricing": {
+        "free": "$0",
+        "proMonthlyUsd": 29,
+        "teamMonthlyUsd": 79,
+        "lifetimeUsd": 79
+      }
+    },
+    {
+      "slug": "vaultredact",
+      "name": "VaultRedact",
+      "type": "vault",
+      "category": "devsecops-vaults",
+      "host": "vaultredact.paran.app",
+      "url": "https://vaultredact.paran.app",
+      "pricingUrl": "https://vaultredact.paran.app/pricing",
+      "mcpUrl": null,
+      "registryName": null,
+      "toolCount": 0,
+      "summary": "Redact HIPAA, PCI-DSS, GDPR PII & secrets, compare .docx legal contracts side-by-side, and burn sensitive document images 100% locally in your browser with SHA-256 audit certificates.",
+      "pricing": {
+        "free": "$0",
+        "proMonthlyUsd": 29,
+        "teamMonthlyUsd": 99,
+        "lifetimeUsd": 79
+      }
+    },
+    {
+      "slug": "vaultsaml",
+      "name": "VaultSAML",
+      "type": "vault",
+      "category": "devsecops-vaults",
+      "host": "vaultsaml.paran.app",
+      "url": "https://vaultsaml.paran.app",
+      "pricingUrl": "https://vaultsaml.paran.app/pricing",
+      "mcpUrl": null,
+      "registryName": null,
+      "toolCount": 0,
+      "summary": "Audit SAML 2.0 XML metadata, assertions, and Base64 SAMLResponse tokens for XSW, CVE-2017-11427, XXE, SHA-1, replay, and http:// ACS risks across 32 rules in browser RAM.",
+      "pricing": {
+        "free": "$0",
+        "proMonthlyUsd": 29,
+        "teamMonthlyUsd": 79,
+        "lifetimeUsd": 79
+      }
+    },
+    {
+      "slug": "vaultsbom",
+      "name": "VaultSBOM",
+      "type": "vault",
+      "category": "devsecops-vaults",
+      "host": "vaultsbom.paran.app",
+      "url": "https://vaultsbom.paran.app",
+      "pricingUrl": "https://vaultsbom.paran.app/pricing",
+      "mcpUrl": null,
+      "registryName": null,
+      "toolCount": 0,
+      "summary": "Validate CycloneDX, SPDX, npm package-lock.json, requirements.txt, and go.mod manifests locally against NTIA EO 14028 & FDA 524B.",
+      "pricing": {
+        "free": "$0",
+        "proMonthlyUsd": 29,
+        "teamMonthlyUsd": 99,
+        "lifetimeUsd": 79
+      }
+    },
+    {
+      "slug": "vaultsheet",
+      "name": "VaultSheet",
+      "type": "vault",
+      "category": "devsecops-vaults",
+      "host": "vaultsheet.paran.app",
+      "url": "https://vaultsheet.paran.app",
+      "pricingUrl": "https://vaultsheet.paran.app/pricing",
+      "mcpUrl": null,
+      "registryName": null,
+      "toolCount": 0,
+      "summary": "Convert bank statement PDFs, OFX/QFX & CSVs into clean Excel (.xlsx), QuickBooks CSV, and Xero CSV 100% locally in your browser with zero file uploads.",
+      "pricing": {
+        "free": "$0",
+        "proMonthlyUsd": 19,
+        "teamMonthlyUsd": 79,
+        "lifetimeUsd": 59
+      }
+    },
+    {
+      "slug": "vaultsql",
+      "name": "VaultSQL",
+      "type": "vault",
+      "category": "devsecops-vaults",
+      "host": "vaultsql.paran.app",
+      "url": "https://vaultsql.paran.app",
+      "pricingUrl": "https://vaultsql.paran.app/pricing",
+      "mcpUrl": null,
+      "registryName": null,
+      "toolCount": 0,
+      "summary": "Audit SQL migrations, Postgres Row-Level Security (RLS), RBAC grants, table locks, and unencrypted PII columns locally in browser RAM against 32 rules.",
+      "pricing": {
+        "free": "$0",
+        "proMonthlyUsd": 29,
+        "teamMonthlyUsd": 79,
+        "lifetimeUsd": 79
+      }
+    },
+    {
+      "slug": "vaultssh",
+      "name": "VaultSSH",
+      "type": "vault",
+      "category": "devsecops-vaults",
+      "host": "vaultssh.paran.app",
+      "url": "https://vaultssh.paran.app",
+      "pricingUrl": "https://vaultssh.paran.app/pricing",
+      "mcpUrl": null,
+      "registryName": null,
+      "toolCount": 0,
+      "summary": "Audit OpenSSH sshd_config, client ssh_config, and authorized_keys against 32 CIS & cryptographic hardening rules 100% locally in browser RAM.",
+      "pricing": {
+        "free": "$0",
+        "proMonthlyUsd": 29,
+        "teamMonthlyUsd": 79,
+        "lifetimeUsd": 79
+      }
+    },
+    {
+      "slug": "vaulttf",
+      "name": "VaultTF",
+      "type": "vault",
+      "category": "devsecops-vaults",
+      "host": "vaulttf.paran.app",
+      "url": "https://vaulttf.paran.app",
+      "pricingUrl": "https://vaulttf.paran.app/pricing",
+      "mcpUrl": null,
+      "registryName": null,
+      "toolCount": 0,
+      "summary": "Audit Terraform HCL (.tf) and Plan JSON (tfplan.json) locally in browser RAM against 32 CIS AWS/Azure/GCP, SOC 2, PCI-DSS, HIPAA, and FinOps checks.",
+      "pricing": {
+        "free": "$0",
+        "proMonthlyUsd": 29,
+        "teamMonthlyUsd": 99,
+        "lifetimeUsd": 79
+      }
+    },
+    {
+      "slug": "vaulttls",
+      "name": "VaultTLS",
+      "type": "vault",
+      "category": "devsecops-vaults",
+      "host": "vaulttls.paran.app",
+      "url": "https://vaulttls.paran.app",
+      "pricingUrl": "https://vaulttls.paran.app/pricing",
+      "mcpUrl": null,
+      "registryName": null,
+      "toolCount": 0,
+      "summary": "Audit NGINX/Apache TLS configs, cipher suites, mTLS verification flags, and X.509 PEM certificates against 32 security rules 100% locally in browser RAM.",
+      "pricing": {
+        "free": "$0",
+        "proMonthlyUsd": 29,
+        "teamMonthlyUsd": 79,
+        "lifetimeUsd": 79
+      }
+    },
+    {
+      "slug": "vbpdocket",
+      "name": "VbpDocket",
+      "type": "mcp",
+      "category": "cms-healthcare",
+      "host": "vbpdocket.paran.app",
+      "url": "https://vbpdocket.paran.app",
+      "pricingUrl": "https://vbpdocket.paran.app/pricing",
+      "mcpUrl": "https://vbpdocket.paran.app/mcp",
+      "registryName": "app.paran.vbpdocket/vbpdocket",
+      "toolCount": 5,
+      "summary": "Benchmark FY2026 CMS HVBP Total Performance Scores and Clinical Outcomes, Person Engagement, Safety, and Efficiency domain scores across U.S. hospitals.",
+      "pricing": {
+        "free": "$0",
+        "proMonthlyUsd": 69,
+        "dataPackOneTimeUsd": 149,
+        "teamMonthlyUsd": 149
+      }
+    }
+  ]
+}

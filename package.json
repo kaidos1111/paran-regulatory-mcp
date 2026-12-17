@@ -13,16 +13,30 @@
     "paran-regulatory-mcp": "./bin/paran-regulatory-mcp.mjs"
   },
   "exports": "./src/router.mjs",
+  "files": [
+    "bin/",
+    "src/",
+    "catalog.json",
+    "README.md",
+    "LICENSE"
+  ],
   "engines": {
     "node": ">=18"
   },
   "scripts": {
     "test": "node --test test/*.test.mjs"
   },
-  "homepage": "https://awarddocket.paran.app/mcp",
+  "homepage": "https://cleardocket.paran.app/directory",
   "keywords": [
     "mcp",
     "model-context-protocol",
+    "mcp-server",
+    "claude-desktop",
+    "claude-code",
+    "cursor-mcp",
+    "windsurf",
+    "ai-agents",
+    "streamable-http",
     "fda",
     "clinicaltrials",
     "cpsc",
@@ -34,6 +48,13 @@
     "fdic",
     "federal-register",
     "cms-hospitals",
+    "cms-vbp",
+    "cms-qip",
+    "cms-oas-cahps",
+    "cms-snf-vbp",
+    "cms-hcahps",
+    "cms-hrrp",
+    "cms-hacrp",
     "nhtsa-recalls",
     "medicare-part-d",
     "fda-food",
