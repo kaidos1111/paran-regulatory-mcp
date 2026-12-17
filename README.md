@@ -1,6 +1,6 @@
 # Paran Regulatory Suite MCP (`paran-regulatory-mcp`)
 
-Unified Model Context Protocol (MCP) stdio bridge federating **108 U.S. federal intelligence tools** across **22 authoritative public-domain intelligence APIs**:
+Unified Model Context Protocol (MCP) stdio bridge federating **118 U.S. federal intelligence tools** across **24 authoritative public-domain intelligence APIs**:
 
 | Prefix | Platform | Official Source | Tools |
 | --- | --- | --- | --- |
@@ -26,12 +26,14 @@ Unified Model Context Protocol (MCP) stdio bridge federating **108 U.S. federal 
 | `renaldocket_*` | [**RenalDocket**](https://renaldocket.paran.app) | U.S. CMS Dialysis Facility Compare, Five-Star Quality Ratings & Mortality/Hospitalization Flags | 5 |
 | `homedocket_*` | [**HomeDocket**](https://homedocket.paran.app) | U.S. CMS Home Health Agencies, PY2026 HHVBP Payment Penalties/Bonuses & HHCAHPS Surveys | 5 |
 | `flooddocket_*` | [**FloodDocket**](https://flooddocket.paran.app) | U.S. OpenFEMA NFIP Sanctions, CRS Flood Insurance Discounts & HMGP Mitigation Grants | 5 |
+| `hospicedocket_*` | [**HospiceDocket**](https://hospicedocket.paran.app) | U.S. CMS Medicare Hospice Providers, Hospice Care Index (HCI) & CAHPS Surveys | 5 |
+| `ascdocket_*` | [**ASCDocket**](https://ascdocket.paran.app) | U.S. CMS Ambulatory Surgical Center Safety Measures (ASC-1..19) & OAS CAHPS | 5 |
 
 ---
 
 ## Official MCP Registry (Streamable HTTP — Zero Install)
 
-All 22 individual intelligence servers are published on the Official Model Context Protocol Registry (`registry.modelcontextprotocol.io`) under verified HTTPS domains:
+All 24 individual intelligence servers are published on the Official Model Context Protocol Registry (`registry.modelcontextprotocol.io`) under verified HTTPS domains:
 
 - `app.paran.cleardocket/cleardocket` → `https://cleardocket.paran.app/mcp`
 - `app.paran.rxdocket/rxdocket` → `https://rxdocket.paran.app/mcp`
@@ -55,6 +57,8 @@ All 22 individual intelligence servers are published on the Official Model Conte
 - `app.paran.renaldocket/renaldocket` → `https://renaldocket.paran.app/mcp`
 - `app.paran.homedocket/homedocket` → `https://homedocket.paran.app/mcp`
 - `app.paran.flooddocket/flooddocket` → `https://flooddocket.paran.app/mcp`
+- `app.paran.hospicedocket/hospicedocket` → `https://hospicedocket.paran.app/mcp`
+- `app.paran.ascdocket/ascdocket` → `https://ascdocket.paran.app/mcp`
 
 ---
 
@@ -90,14 +94,16 @@ Add this configuration to `claude_desktop_config.json` or `.cursor/mcp.json`:
         "DISASTERDOCKET_API_KEY": "",
         "RENALDOCKET_API_KEY": "",
         "HOMEDOCKET_API_KEY": "",
-        "FLOODDOCKET_API_KEY": ""
+        "FLOODDOCKET_API_KEY": "",
+        "HOSPICEDOCKET_API_KEY": "",
+        "ASCDOCKET_API_KEY": ""
       }
     }
   }
 }
 ```
 
-- **Free Discovery Mode ($0, zero signup):** Leave any API key blank to query all 108 tools (discovery-capped up to 5 rows/call).
+- **Free Discovery Mode ($0, zero signup):** Leave any API key blank to query all 118 tools (discovery-capped up to 5 rows/call).
 - **Team Uncapped Mode:** Provide a Team API key for up to **50 rows per call** plus full CSV exports and 1-click JSON Data Packs.
 - **Transport Security:** `paran-regulatory-mcp` refuses to transmit any API key over non-HTTPS endpoints (except loopback `127.0.0.1` / `localhost` during local testing).
 
@@ -106,7 +112,7 @@ Add this configuration to `claude_desktop_config.json` or `.cursor/mcp.json`:
 ## CLI Usage
 
 ```bash
-# List all 108 federated tools
+# List all 118 federated tools
 npx -y github:kaidos1111/paran-regulatory-mcp --list-tools
 
 # Screen a corporate counterparty against OFAC / BIS Entity List

@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "app.paran.ascdocket/ascdocket",
+  "title": "ASCDocket CMS Surgical Centers",
+  "description": "U.S. CMS Ambulatory Surgical Center safety events, outcomes & OAS CAHPS linear mean scores.",
+  "version": "1.0.0",
+  "websiteUrl": "https://ascdocket.paran.app/mcp",
+  "repository": {
+    "url": "https://github.com/kaidos1111/paran-regulatory-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://ascdocket.paran.app/mcp"
+    }
+  ]
+}
